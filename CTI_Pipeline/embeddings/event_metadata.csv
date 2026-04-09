@@ -1,0 +1,1393 @@
+event_id,timestamp,image_name,command_line_cleaned
+1,2025-11-28 03:57:15.721249400+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=utility --utility-sub-type=asset_store.mojom.assetstoreservice --lang=en-us --service-sandbox-type=asset_store_service --always-read-main-dll --metrics-shmem-handle=5852,i,10533775704986136673,14276654067903785913,524288 --field-trial-handle=1896,i,16608842727683222198,7777806607527596608,262144 --variations-seed-version --trace-process-track-uuid=3190709002241582927 --mojo-platform-channel-handle=4760 /prefetch:8"
+1,2025-11-28 03:57:07.832649200+00:00,svchost.exe,svchost.exe -k netsvcs -p -s gpsvc
+1,2025-11-28 03:57:07.559600700+00:00,taskhostw.exe,taskhostw.exe -registerdevice -protectionstatechanged -freenetworkonly
+1,2025-11-28 03:56:54.957486+00:00,mpcmdrun.exe,"""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\mpcmdrun.exe"" signaturesupdateservice -schedulejob -unmanagedupdate"
+1,2025-11-28 03:56:54.686116400+00:00,mpcmdrun.exe,"""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\mpcmdrun.exe"" signatureupdate -schedulejob -restrictprivileges"
+1,2025-11-28 03:55:18.116511900+00:00,notepad.exe,"""notepad.exe"" ""c:\cti pipeline\collect_benign_data.ps1"""
+1,2025-11-28 03:53:32.331597200+00:00,notepad.exe,"""notepad.exe"" ""c:\cti pipeline\collect_benign_data.ps1"""
+1,2025-11-28 03:53:28.954599600+00:00,notepad.exe,"""notepad.exe"" ""c:\cti pipeline\export_logs.ps1"""
+1,2025-11-28 03:53:11.625580500+00:00,notepad.exe,"""notepad.exe"" ""c:\cti pipeline\collect_benign_data.ps1"""
+1,2025-11-28 03:53:11.507810900+00:00,smartscreen.exe,smartscreen.exe -embedding
+13,2025-11-28 03:52:57.569037+00:00,wmiadap.exe,
+13,2025-11-28 03:52:57.569002500+00:00,wmiadap.exe,
+13,2025-11-28 03:52:57.568967900+00:00,wmiadap.exe,
+13,2025-11-28 03:52:57.568927900+00:00,wmiadap.exe,
+13,2025-11-28 03:52:57.568883400+00:00,wmiadap.exe,
+13,2025-11-28 03:52:57.568828+00:00,wmiadap.exe,
+13,2025-11-28 03:52:57.568779300+00:00,wmiadap.exe,
+13,2025-11-28 03:52:57.568738600+00:00,wmiadap.exe,
+13,2025-11-28 03:52:57.568696100+00:00,wmiadap.exe,
+13,2025-11-28 03:52:57.568656100+00:00,wmiadap.exe,
+13,2025-11-28 03:52:57.568611+00:00,wmiadap.exe,
+13,2025-11-28 03:52:57.568565600+00:00,wmiadap.exe,
+13,2025-11-28 03:52:57.568497900+00:00,wmiadap.exe,
+12,2025-11-28 03:52:57.568293300+00:00,wmiadap.exe,
+13,2025-11-28 03:52:57.568237900+00:00,wmiadap.exe,
+12,2025-11-28 03:52:54.749864400+00:00,wmiadap.exe,
+13,2025-11-28 03:52:54.749806800+00:00,wmiadap.exe,
+13,2025-11-28 03:52:54.749628300+00:00,wmiadap.exe,
+13,2025-11-28 03:52:54.749571900+00:00,wmiadap.exe,
+13,2025-11-28 03:52:54.749512400+00:00,wmiadap.exe,
+13,2025-11-28 03:52:54.749439300+00:00,wmiadap.exe,
+13,2025-11-28 03:52:54.749381+00:00,wmiadap.exe,
+13,2025-11-28 03:52:54.749329600+00:00,wmiadap.exe,
+13,2025-11-28 03:52:54.695407100+00:00,wmiadap.exe,
+13,2025-11-28 03:52:54.687775100+00:00,wmiadap.exe,
+12,2025-11-28 03:52:54.674417400+00:00,wmiadap.exe,
+12,2025-11-28 03:52:54.674216100+00:00,wmiadap.exe,
+12,2025-11-28 03:52:54.674158400+00:00,wmiadap.exe,
+12,2025-11-28 03:52:54.674089100+00:00,wmiadap.exe,
+12,2025-11-28 03:52:54.673428400+00:00,wmiadap.exe,
+12,2025-11-28 03:52:54.673380800+00:00,wmiadap.exe,
+13,2025-11-28 03:52:54.673247800+00:00,wmiadap.exe,
+13,2025-11-28 03:52:54.673188100+00:00,wmiadap.exe,
+13,2025-11-28 03:52:54.662901+00:00,wmiadap.exe,
+13,2025-11-28 03:52:51.879538800+00:00,explorer.exe,
+22,2025-11-28 03:52:30.352172100+00:00,svchost.exe,
+22,2025-11-28 03:52:30.352149+00:00,searchapp.exe,
+11,2025-11-28 03:52:29.241202600+00:00,powershell.exe,
+1,2025-11-28 03:52:28.494501+00:00,powershell.exe,"""powershell.exe"""
+1,2025-11-28 03:52:27.221916+00:00,consent.exe,consent.exe 7352 468 00000236ece36310
+1,2025-11-28 03:52:17.239892200+00:00,taskhostw.exe,taskhostw.exe
+11,2025-11-28 03:52:16.289720300+00:00,svchost.exe,
+11,2025-11-28 03:52:16.284680100+00:00,svchost.exe,
+11,2025-11-28 03:52:16.281014500+00:00,svchost.exe,
+11,2025-11-28 03:52:16.274850+00:00,svchost.exe,
+11,2025-11-28 03:52:16.249672100+00:00,svchost.exe,
+11,2025-11-28 03:52:16.247156600+00:00,svchost.exe,
+11,2025-11-28 03:52:16.242702900+00:00,svchost.exe,
+11,2025-11-28 03:52:16.236080900+00:00,svchost.exe,
+11,2025-11-28 03:52:16.216958500+00:00,svchost.exe,
+1,2025-11-28 03:52:14.920743+00:00,mousocoreworker.exe,mousocoreworker.exe -embedding
+5,2025-11-28 03:51:56.973394400+00:00,onedrivestandaloneupdater.exe,
+1,2025-11-28 03:51:44.236492300+00:00,wmiadap.exe,wmiadap.exe /f /t /r
+11,2025-11-28 03:51:30.601374700+00:00,powershell.exe,
+1,2025-11-28 03:51:29.480253500+00:00,powershell.exe,"""powershell.exe"""
+1,2025-11-28 03:51:28.203671300+00:00,consent.exe,consent.exe 7352 468 00000236ece36310
+1,2025-11-28 03:51:21.519700400+00:00,svchost.exe,svchost.exe -k netsvcs -p -s wisvc
+22,2025-11-28 03:51:12.035900300+00:00,msedge.exe,
+1,2025-11-28 03:51:10.334524400+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=utility --utility-sub-type=asset_store.mojom.assetstoreservice --lang=en-us --service-sandbox-type=asset_store_service --always-read-main-dll --metrics-shmem-handle=3200,i,8371139133683185300,14297903262655486648,524288 --field-trial-handle=1896,i,16608842727683222198,7777806607527596608,262144 --variations-seed-version --trace-process-track-uuid=3190709001304541078 --mojo-platform-channel-handle=3964 /prefetch:8"
+11,2025-11-28 03:51:08.788010+00:00,powershell.exe,
+1,2025-11-28 03:51:07.996199900+00:00,powershell.exe,powershell.exe -executionpolicy restricted -command write-host 'final result: 1';
+5,2025-11-28 03:50:58.753663700+00:00,filecoauth.exe,
+22,2025-11-28 03:50:55.447185200+00:00,compattelrunner.exe,
+13,2025-11-28 03:50:55.407049700+00:00,svchost.exe,
+1,2025-11-28 03:50:53.280578200+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --default-search-provider=? --out-pipe-name=msedgedefault640672d7hb144h421eh80c6h064a5c111731"
+1,2025-11-28 03:50:52.919873200+00:00,filecoauth.exe,"""filecoauth.exe"" -embedding"
+1,2025-11-28 03:50:52.743647300+00:00,useroobebroker.exe,useroobebroker.exe -embedding
+1,2025-11-28 03:50:52.268865600+00:00,musnotifyicon.exe,%%systemroot%%\system32\musnotifyicon.exe notifytrayicon 13
+3,2025-11-28 03:50:50.708688500+00:00,onedrivestandaloneupdater.exe,
+22,2025-11-28 03:50:50.524108400+00:00,onedrivestandaloneupdater.exe,
+11,2025-11-28 03:50:50.451547200+00:00,msmpeng.exe,
+1,2025-11-28 03:50:48.447032700+00:00,svchost.exe,svchost.exe -k netsvcs -p
+1,2025-11-28 03:50:48.152390200+00:00,svchost.exe,svchost.exe -k netsvcs -p -s pushtoinstall
+1,2025-11-28 03:50:47.729223100+00:00,onedrivestandaloneupdater.exe,"""onedrivestandaloneupdater.exe"" /reporting"
+1,2025-11-28 03:50:47.562087100+00:00,systemsettings.exe,"""systemsettings.exe"" -servername:microsoft.windows.immersivecontrolpanel"
+1,2025-11-28 03:50:47.247996900+00:00,usoclient.exe,"""usoclient.exe"" startscan"
+1,2025-11-28 03:50:47.222762200+00:00,rundll32.exe,"""rundll32.exe"" c:\windows\system32\pcasvc.dll,pcapatchsdbtask"
+1,2025-11-28 03:50:47.209934100+00:00,wsqmcons.exe,"""wsqmcons.exe"""
+1,2025-11-28 03:50:47.206005500+00:00,microsoftedgeupdate.exe,"""c:\program files (x86)\microsoft\edgeupdate\microsoftedgeupdate.exe"" /ua /installsource scheduler"
+1,2025-11-28 03:50:47.202996300+00:00,plugscheduler.exe,"""c:\program files\ruxim\plugscheduler.exe"""
+1,2025-11-28 03:50:47.192294300+00:00,taskhostw.exe,taskhostw.exe
+1,2025-11-28 03:50:47.191129700+00:00,sc.exe,"""sc.exe"" start wuauserv"
+1,2025-11-28 03:50:47.190325100+00:00,sc.exe,"""sc.exe"" start pushtoinstall registration"
+1,2025-11-28 03:50:47.177014+00:00,devicecensus.exe,"""devicecensus.exe"" systemcxt"
+1,2025-11-28 03:50:47.163390400+00:00,microsoftedgeupdate.exe,"""c:\program files (x86)\microsoft\edgeupdate\microsoftedgeupdate.exe"" /c"
+1,2025-11-28 03:50:47.156016200+00:00,wermgr.exe,"""wermgr.exe"" -upload"
+1,2025-11-28 03:50:47.061602200+00:00,mpsigstub.exe,mpsigstub.exe /stub 1.1.24010.2001 /payload 1.441.543.0 /mpwustub /program am_delta_patch_1.441.521.0.exe wd /q
+1,2025-11-28 03:50:47.004783200+00:00,am_delta_patch_1.441.521.0.exe,"""am_delta_patch_1.441.521.0.exe"" wd /q"
+11,2025-11-28 03:50:46.958467400+00:00,svchost.exe,
+1,2025-11-28 03:50:46.849758100+00:00,wuauclt.exe,"""wuauclt.exe"" /updatedeploymentprovider updatedeploymentprovider.dll /classid 8f9225c5-368b-4fc6-a1f0-c913fa7b36fc /runhandlercomserver"
+1,2025-11-28 03:50:23.487592700+00:00,wermgr.exe,"""wermgr.exe"" -upload"
+1,2025-11-28 03:50:23.481113200+00:00,taskhostw.exe,taskhostw.exe
+11,2025-11-28 03:50:21.909392+00:00,svchost.exe,
+11,2025-11-28 03:50:21.900991+00:00,svchost.exe,
+11,2025-11-28 03:50:21.894879300+00:00,svchost.exe,
+11,2025-11-28 03:50:21.884484300+00:00,svchost.exe,
+11,2025-11-28 03:50:21.828546700+00:00,svchost.exe,
+11,2025-11-28 03:50:21.822258800+00:00,svchost.exe,
+11,2025-11-28 03:50:21.812468400+00:00,svchost.exe,
+11,2025-11-28 03:50:21.803462100+00:00,svchost.exe,
+11,2025-11-28 03:50:21.770903100+00:00,svchost.exe,
+1,2025-11-28 03:50:10.324091800+00:00,applicationframehost.exe,applicationframehost.exe -embedding
+1,2025-11-28 03:50:05.476056700+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=gpu-process --disable-gpu-sandbox --use-gl=disabled --gpu-vendor-id=5140 --gpu-device-id=140 --gpu-sub-system-id=0 --gpu-revision=0 --gpu-driver-version=10.0.19041.2788 --gpu-preferences=saaaaaaaaadoaaaeaaaaaaaaaaaaagaaaqaaaaaaaaaaaaaaaaaaaeiaaaaaaaaaaaaaaaaaaaaqaaaaaaaaabaaaaaaaaaacaaaaaaaaaaiaaaaaaaaaa== --always-read-main-dll --metrics-shmem-handle=3956,i,7411864027645604473,6020095348079096888,262144 --field-trial-handle=1896,i,16608842727683222198,7777806607527596608,262144 --variations-seed-version --trace-process-track-uuid=3190709000367499229 --mojo-platform-channel-handle=5972 /prefetch:8"
+1,2025-11-28 03:50:00.894652200+00:00,usoclient.exe,"""usoclient.exe"" startmodelupdates"
+1,2025-11-28 03:49:48.147148800+00:00,taskhostw.exe,taskhostw.exe
+11,2025-11-28 03:49:41.648544700+00:00,svchost.exe,
+11,2025-11-28 03:49:41.641325600+00:00,svchost.exe,
+11,2025-11-28 03:49:41.637291800+00:00,svchost.exe,
+11,2025-11-28 03:49:41.628974200+00:00,svchost.exe,
+11,2025-11-28 03:49:41.589892400+00:00,svchost.exe,
+11,2025-11-28 03:49:41.585783900+00:00,svchost.exe,
+11,2025-11-28 03:49:41.577499900+00:00,svchost.exe,
+11,2025-11-28 03:49:41.564829300+00:00,svchost.exe,
+11,2025-11-28 03:49:41.529857400+00:00,svchost.exe,
+1,2025-11-28 03:49:41.079666100+00:00,svchost.exe,svchost.exe -k localservicenetworkrestricted -p -s wscsvc
+1,2025-11-28 03:49:41.066351300+00:00,mousocoreworker.exe,mousocoreworker.exe -embedding
+1,2025-11-28 03:49:40.910646200+00:00,svchost.exe,svchost.exe -k netsvcs -p -s usosvc
+1,2025-11-28 03:49:40.508327+00:00,sgrmbroker.exe,sgrmbroker.exe
+1,2025-11-28 03:49:40.227972300+00:00,svchost.exe,svchost.exe -k localsystemnetworkrestricted -p -s storsvc
+1,2025-11-28 03:49:40.191342500+00:00,microsoftedgeupdate.exe,"""c:\program files (x86)\microsoft\edgeupdate\microsoftedgeupdate.exe"" /c"
+1,2025-11-28 03:49:40.118400300+00:00,microsoftedgeupdate.exe,"""c:\program files (x86)\microsoft\edgeupdate\microsoftedgeupdate.exe"" /svc"
+1,2025-11-28 03:49:05.827521900+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=utility --utility-sub-type=unzip.mojom.unzipper --lang=en-us --service-sandbox-type=service --always-read-main-dll --metrics-shmem-handle=6016,i,5172122801797035081,6835102922292290543,524288 --field-trial-handle=1896,i,16608842727683222198,7777806607527596608,262144 --variations-seed-version --trace-process-track-uuid=3190708999430457380 --mojo-platform-channel-handle=4452 /prefetch:8"
+22,2025-11-28 03:48:50.552834500+00:00,msedge.exe,
+3,2025-11-28 03:48:36.982726400+00:00,onedrive.sync.service.exe,
+5,2025-11-28 03:48:17.628970700+00:00,filecoauth.exe,
+3,2025-11-28 03:48:12.327506300+00:00,onedrive.sync.service.exe,
+22,2025-11-28 03:48:10.480515200+00:00,onedrive.exe,
+13,2025-11-28 03:48:10.152096800+00:00,onedrive.sync.service.exe,
+5,2025-11-28 03:48:09.463705500+00:00,onedrivesetup.exe,
+5,2025-11-28 03:48:09.426488800+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:09.384573100+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:09.383617300+00:00,onedrivesetup.exe,
+3,2025-11-28 03:48:09.073951900+00:00,onedrive.exe,
+3,2025-11-28 03:48:09.068185700+00:00,onedrive.exe,
+3,2025-11-28 03:48:09.064558700+00:00,onedrive.exe,
+3,2025-11-28 03:48:09.058376300+00:00,onedrive.exe,
+3,2025-11-28 03:48:09.050506+00:00,onedrive.exe,
+13,2025-11-28 03:48:08.817241500+00:00,onedrivesetup.exe,
+1,2025-11-28 03:48:08.736112800+00:00,onedrive.sync.service.exe,/silentconfig
+13,2025-11-28 03:48:08.298378100+00:00,onedrive.exe,
+13,2025-11-28 03:48:08.298314800+00:00,onedrive.exe,
+1,2025-11-28 03:48:08.227756700+00:00,taskhostw.exe,taskhostw.exe $(arg0)
+1,2025-11-28 03:48:07.777511300+00:00,filecoauth.exe,"""filecoauth.exe"" -embedding"
+22,2025-11-28 03:48:07.449485500+00:00,onedrive.exe,
+3,2025-11-28 03:48:05.086709700+00:00,onedrivesetup.exe,
+3,2025-11-28 03:48:05.084982900+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:04.889723300+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.888949600+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.888228900+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.887976600+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.881120700+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.869935500+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.852839400+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.852754600+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.852623400+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.852368800+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.852284200+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.852208600+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.852126100+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.851378400+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.851298700+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.851219100+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.850909800+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.850831200+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.850152600+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.849987700+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.849417600+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.849342400+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.848856100+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.848779600+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.848166900+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.848092300+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.847606+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.847529500+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.846715500+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.846639900+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.846149200+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.846073600+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.845581+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.845505700+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.845014200+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.844937700+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.844399900+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.844324600+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.843832300+00:00,onedrive.exe,
+13,2025-11-28 03:48:04.843754300+00:00,onedrive.exe,
+3,2025-11-28 03:48:03.924162600+00:00,onedrivesetup.exe,
+22,2025-11-28 03:48:03.591730800+00:00,onedrivesetup.exe,
+1,2025-11-28 03:48:03.173093800+00:00,onedrive.exe,/updateinstalled /background
+13,2025-11-28 03:48:02.962290600+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.960245500+00:00,onedrivesetup.exe,
+11,2025-11-28 03:48:02.871037100+00:00,svchost.exe,
+11,2025-11-28 03:48:02.772939800+00:00,svchost.exe,
+13,2025-11-28 03:48:02.753683200+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.753452200+00:00,onedrivesetup.exe,
+5,2025-11-28 03:48:02.752301+00:00,filesyncconfig.exe,
+11,2025-11-28 03:48:02.734680+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.725471600+00:00,filesyncconfig.exe,
+13,2025-11-28 03:48:02.723792+00:00,filesyncconfig.exe,
+13,2025-11-28 03:48:02.627435500+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.627359600+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.626967500+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.626386700+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.622724700+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.622565100+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.622257800+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.622158900+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.622093200+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.622026500+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.621961700+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.621539700+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.581523400+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.561904900+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.532834100+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.532750200+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.532664900+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.532574700+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.532075700+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.531459600+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.531346500+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.531264+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.531181400+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.531107100+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.531029600+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.530944200+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.529599900+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.529286700+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.527796+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.527704500+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.526320900+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.526229600+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.524800100+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.524482100+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.523329500+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.521895800+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.521355300+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.520234100+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.519680700+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.519599900+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.519065400+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.518976600+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.514992+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.514909500+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.512469+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.512386500+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.511861400+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.511777500+00:00,onedrivesetup.exe,
+12,2025-11-28 03:48:02.378982900+00:00,onedrivesetup.exe,
+12,2025-11-28 03:48:02.378920700+00:00,onedrivesetup.exe,
+12,2025-11-28 03:48:02.378858700+00:00,onedrivesetup.exe,
+12,2025-11-28 03:48:02.378792900+00:00,onedrivesetup.exe,
+12,2025-11-28 03:48:02.378726+00:00,onedrivesetup.exe,
+12,2025-11-28 03:48:02.378663600+00:00,onedrivesetup.exe,
+12,2025-11-28 03:48:02.378577+00:00,onedrivesetup.exe,
+12,2025-11-28 03:48:02.378516100+00:00,onedrivesetup.exe,
+12,2025-11-28 03:48:02.378454900+00:00,onedrivesetup.exe,
+12,2025-11-28 03:48:02.378400200+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.180513500+00:00,onedrivesetup.exe,
+13,2025-11-28 03:48:02.045830500+00:00,svchost.exe,
+1,2025-11-28 03:48:02.025500200+00:00,filesyncconfig.exe,"""filesyncconfig.exe"""
+11,2025-11-28 03:48:01.893043600+00:00,onedrivesetup.exe,
+11,2025-11-28 03:48:01.566411500+00:00,onedrivesetup.exe,
+11,2025-11-28 03:48:01.527471+00:00,onedrivesetup.exe,
+11,2025-11-28 03:48:01.503811+00:00,onedrivesetup.exe,
+11,2025-11-28 03:48:01.256392200+00:00,onedrivesetup.exe,
+11,2025-11-28 03:48:01.245642+00:00,onedrivesetup.exe,
+5,2025-11-28 03:48:01.118843200+00:00,onedrive.exe,
+1,2025-11-28 03:48:00.978885500+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=utility --utility-sub-type=chrome.mojom.utilwin --lang=en-us --service-sandbox-type=none --message-loop-type-ui --always-read-main-dll --metrics-shmem-handle=6056,i,13095321742720504993,130772023784524189,524288 --field-trial-handle=1896,i,16608842727683222198,7777806607527596608,262144 --variations-seed-version --trace-process-track-uuid=3190708998493415531 --mojo-platform-channel-handle=6088 /prefetch:8"
+1,2025-11-28 03:48:00.973555100+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=utility --utility-sub-type=chrome.mojom.utilwin --lang=en-us --service-sandbox-type=none --message-loop-type-ui --always-read-main-dll --metrics-shmem-handle=6052,i,16250038213640081581,3170083732492339959,524288 --field-trial-handle=1896,i,16608842727683222198,7777806607527596608,262144 --variations-seed-version --trace-process-track-uuid=3190708997556373682 --mojo-platform-channel-handle=6080 /prefetch:8"
+1,2025-11-28 03:48:00.966140300+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=utility --utility-sub-type=chrome.mojom.utilwin --lang=en-us --service-sandbox-type=none --message-loop-type-ui --always-read-main-dll --metrics-shmem-handle=6076,i,2529005421537101105,1987729040157280935,524288 --field-trial-handle=1896,i,16608842727683222198,7777806607527596608,262144 --variations-seed-version --trace-process-track-uuid=3190708996619331833 --mojo-platform-channel-handle=6064 /prefetch:8"
+11,2025-11-28 03:47:58.535083800+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:58.131599100+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:57.867291900+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:57.852862800+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:57.841794400+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:57.831000300+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:57.811525500+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:57.774319500+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:57.760643200+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:57.332777800+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:57.322460700+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:55.563414300+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:55.505113800+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:54.851441600+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:54.846748400+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:54.832961400+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:54.822882500+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:54.818607200+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:54.811385600+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:54.808473900+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:54.085947100+00:00,onedrivesetup.exe,
+1,2025-11-28 03:47:54.081972900+00:00,dmclient.exe,"""dmclient.exe"" utcwnf"
+11,2025-11-28 03:47:54.073549300+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.624478900+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.616139400+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.612452600+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.608805300+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.607673100+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.605872100+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.602452600+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.599927100+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.597637300+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.595915900+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.588004300+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.576341700+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.554294300+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.438128700+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.422058900+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.417139+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.400199800+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.343078300+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.337242+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.325366900+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.318775300+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.277507+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.275160400+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.267993100+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.231783800+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.226043500+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.210027800+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.123087900+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.116503600+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.053991800+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:53.016300+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:52.993899100+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:52.973356600+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:52.926771400+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:52.895011+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:52.887006200+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:52.882070100+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:52.874067100+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:52.862558300+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:52.847986900+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:52.835654+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:52.478181200+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:52.444698800+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:52.428250200+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:52.341244200+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:52.320117400+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:52.316714800+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:52.313799700+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:52.311561500+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:52.310255+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:52.308777800+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:52.302168500+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:52.269178700+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:52.254855700+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:52.231845100+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:52.144085100+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:52.066238600+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:52.038088400+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:52.036231500+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.973367900+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.971145500+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.969197700+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.958516800+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.908887900+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.894246100+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.874585200+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.848061+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.846224100+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.832965800+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.828220200+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.822769500+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.817581600+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.800979600+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.784550600+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.777078400+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.775650400+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.745483500+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.694814100+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.670769400+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.666115+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.661823500+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.656210200+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.589456400+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.585990900+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.556540300+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.550662100+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.494571+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.461383+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.450821500+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.436566400+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.413934600+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.340730+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.336960900+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.328573+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.293304600+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.282387600+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.275902600+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.273034900+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.265002700+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.258186300+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.246678500+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.238086800+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.231426800+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.226604900+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.218640900+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.211366500+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.199341200+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.095506600+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.075066700+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.071098700+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.066993700+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.046738500+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.044927800+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.032919+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.028636+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.025998300+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:51.023059200+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.992897300+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.991652100+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.987925700+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.983601800+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.981520700+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.979358500+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.975486200+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.974328800+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.972709300+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.971568200+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.968478800+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.965987600+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.962176400+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.960781400+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.958901600+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.957088400+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.955498100+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.953443400+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.952130500+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.950330+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.948057800+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.946453900+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.944655400+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.942458900+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.940964200+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.938689900+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.936419600+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.935070900+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.933098300+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.930679200+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.927888500+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.926231800+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.923941300+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.922831900+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.919944500+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.918367500+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.916612200+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.915159500+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.913156200+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.911393400+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.910120100+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.908103500+00:00,onedrivesetup.exe,
+11,2025-11-28 03:47:50.885019400+00:00,onedrivesetup.exe,
+13,2025-11-28 03:47:47.222834+00:00,svchost.exe,
+13,2025-11-28 03:47:47.222461200+00:00,svchost.exe,
+13,2025-11-28 03:47:47.221635900+00:00,svchost.exe,
+13,2025-11-28 03:47:47.221259600+00:00,svchost.exe,
+3,2025-11-28 03:47:46.929216+00:00,onedrivesetup.exe,
+1,2025-11-28 03:47:46.522047400+00:00,onedrivesetup.exe,onedrivesetup.exe /update /restart /updatesource:odu /peruser /childprocess /extractfileswithlessthreadcount /renamereplaceonedriveexe /renamereplaceodsuexe /removenoncurrentversions /enableodsureportingmode /installwebview2 /setperprocesssystemdpiforceoffkey /enablenucleusautostartfix /registeronedrivelauncherautostarttask /enableonedrivelauncherrampdownloads /enabledeltabuildtotelemetryfeatureset /relaunchod4appharness /argperformnucleuslocalaccessrepair /performedgenucleusrepair /performchromenucleusrepair
+22,2025-11-28 03:47:46.476520400+00:00,onedrivesetup.exe,
+1,2025-11-28 03:47:45.667053300+00:00,svchost.exe,svchost.exe -k netsvcs -p -s lfsvc
+1,2025-11-28 03:47:44.558115500+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=utility --utility-sub-type=entity_extraction_service.mojom.extractor --lang=en-us --service-sandbox-type=entity_extraction --onnx-enabled-for-ee --always-read-main-dll --metrics-shmem-handle=5044,i,4746791973232320900,17040576164268398836,524288 --field-trial-handle=1896,i,16608842727683222198,7777806607527596608,262144 --variations-seed-version --trace-process-track-uuid=3190708993808206286 --mojo-platform-channel-handle=5088 /prefetch:8"
+1,2025-11-28 03:47:44.553806600+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=utility --utility-sub-type=asset_store.mojom.assetstoreservice --lang=en-us --service-sandbox-type=asset_store_service --always-read-main-dll --metrics-shmem-handle=5064,i,2056074094767062975,2131757418146404849,524288 --field-trial-handle=1896,i,16608842727683222198,7777806607527596608,262144 --variations-seed-version --trace-process-track-uuid=3190708994745248135 --mojo-platform-channel-handle=5108 /prefetch:8"
+13,2025-11-28 03:47:43.900581300+00:00,svchost.exe,
+12,2025-11-28 03:47:43.872193200+00:00,svchost.exe,
+1,2025-11-28 03:47:43.738942300+00:00,svchost.exe,svchost.exe -k localsystemnetworkrestricted -p -s pcasvc
+1,2025-11-28 03:47:43.694187700+00:00,onedrivesetup.exe,"""onedrivesetup.exe"" /update /restart /updatesource:odu"
+11,2025-11-28 03:47:37.186385400+00:00,onedrive.exe,
+1,2025-11-28 03:47:35.081262300+00:00,tiworker.exe,tiworker.exe -embedding
+1,2025-11-28 03:47:34.707706700+00:00,trustedinstaller.exe,trustedinstaller.exe
+11,2025-11-28 03:47:33.669101600+00:00,sihclient.exe,
+1,2025-11-28 03:47:32.893678500+00:00,wlrmdr.exe,-c -s 0 -f 0 -t empty -m empty -a 0 -u empty
+1,2025-11-28 03:47:31.968903700+00:00,taskhostw.exe,taskhostw.exe syncfromcloud
+22,2025-11-28 03:47:30.611401700+00:00,msedge.exe,
+1,2025-11-28 03:47:28.126791700+00:00,rundll32.exe,"rundll32.exe c:\windows\system32\shell32.dll,shcreatelocalserverrundll <guid> -embedding"
+22,2025-11-28 03:47:27.489119600+00:00,svchost.exe,
+1,2025-11-28 03:47:26.864636+00:00,mmc.exe,"""mmc.exe"" ""c:\windows\system32\eventvwr.msc"""
+1,2025-11-28 03:47:26.748346800+00:00,eventvwr.exe,"""eventvwr.exe"""
+1,2025-11-28 03:47:26.310828200+00:00,consent.exe,consent.exe 7352 318 00000236ece35ff0
+1,2025-11-28 03:47:26.205024600+00:00,eventvwr.exe,"""eventvwr.exe"""
+13,2025-11-28 03:47:24.024235700+00:00,svchost.exe,
+13,2025-11-28 03:47:24.024154400+00:00,svchost.exe,
+13,2025-11-28 03:47:24.023693+00:00,svchost.exe,
+13,2025-11-28 03:47:24.023384500+00:00,svchost.exe,
+1,2025-11-28 03:47:23.585006600+00:00,rundll32.exe,"rundll32.exe shell32.dll,shcreatelocalserverrundll <guid> -embedding"
+1,2025-11-28 03:47:23.122640300+00:00,sihclient.exe,sihclient.exe /cv p38ofch0puaqtf+z3fx86w.0.1
+22,2025-11-28 03:47:21.735772200+00:00,onedrive.exe,
+3,2025-11-28 03:47:21.438747800+00:00,onedrive.exe,
+3,2025-11-28 03:47:21.098176400+00:00,onedrive.exe,
+3,2025-11-28 03:47:20.749000400+00:00,onedrive.exe,
+1,2025-11-28 03:47:19.051078100+00:00,identity_helper.exe,"""c:\program files (x86)\microsoft\edge\application\142.0.3595.94\identity_helper.exe"" --type=utility --utility-sub-type=winrt_app_id.mojom.winrtappidservice --lang=en-us --service-sandbox-type=none --always-read-main-dll --metrics-shmem-handle=3884,i,5865840623463044611,9238807884005527091,524288 --field-trial-handle=1896,i,16608842727683222198,7777806607527596608,262144 --variations-seed-version --trace-process-track-uuid=3190708990997080739 --mojo-platform-channel-handle=4448 /prefetch:8"
+22,2025-11-28 03:47:18.968302500+00:00,msedge.exe,
+22,2025-11-28 03:47:18.967544500+00:00,msedge.exe,
+22,2025-11-28 03:47:18.964773600+00:00,msedge.exe,
+1,2025-11-28 03:47:18.867753900+00:00,identity_helper.exe,"""c:\program files (x86)\microsoft\edge\application\142.0.3595.94\identity_helper.exe"" --type=utility --utility-sub-type=winrt_app_id.mojom.winrtappidservice --lang=en-us --service-sandbox-type=none --always-read-main-dll --metrics-shmem-handle=3884,i,5865840623463044611,9238807884005527091,524288 --field-trial-handle=1896,i,16608842727683222198,7777806607527596608,262144 --variations-seed-version --trace-process-track-uuid=3190708990997080739 --mojo-platform-channel-handle=4448 /prefetch:8"
+13,2025-11-28 03:47:18.608781+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.608474+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.608086100+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.608027800+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.603646700+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.597255800+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.578745+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.578671+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.578539400+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.578003+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.577928800+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.577862700+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.577794100+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.577721700+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.577560700+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.576751+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.576685800+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.576610900+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.575523900+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.574994900+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.573127700+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.573056200+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.572252500+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.572037800+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.571621100+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.571556300+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.570990100+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.570924600+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.570361900+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.570260400+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.569697200+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.569632200+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.568499700+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.568431500+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.567985200+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.567918100+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.566330700+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.566225700+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.565171+00:00,onedrive.exe,
+13,2025-11-28 03:47:18.565078200+00:00,onedrive.exe,
+1,2025-11-28 03:47:17.794499200+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=utility --utility-sub-type=storage.mojom.storageservice --lang=en-us --service-sandbox-type=service --always-read-main-dll --metrics-shmem-handle=2576,i,15160625581490021231,13475609778456467856,524288 --field-trial-handle=1896,i,16608842727683222198,7777806607527596608,262144 --variations-seed-version --trace-process-track-uuid=3190708990060038890 --mojo-platform-channel-handle=2588 /prefetch:8"
+1,2025-11-28 03:47:17.572598+00:00,elevation_service.exe,"""c:\program files (x86)\microsoft\edge\application\142.0.3595.94\elevation_service.exe"""
+1,2025-11-28 03:47:17.141307400+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=gpu-process --no-pre-read-main-dll --gpu-preferences=saaaaaaaaadgaaaeaaaaaaaaaaaaagaaaqaaaaaaaaaaaaaaaaaaaaiaaaaaaaaaaaaaaaaaaaaqaaaaaaaaabaaaaaaaaaacaaaaaaaaaaiaaaaaaaaaa== --always-read-main-dll --metrics-shmem-handle=1700,i,14336870364187985421,16369794110611664361,262144 --field-trial-handle=1896,i,16608842727683222198,7777806607527596608,262144 --variations-seed-version --trace-process-track-uuid=3190708988185955192 --mojo-platform-channel-handle=1892 /prefetch:2"
+1,2025-11-28 03:47:17.140616300+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=utility --utility-sub-type=network.mojom.networkservice --lang=en-us --service-sandbox-type=none --always-read-main-dll --metrics-shmem-handle=2096,i,4465904364625145576,5114669451243252499,524288 --field-trial-handle=1896,i,16608842727683222198,7777806607527596608,262144 --variations-seed-version --trace-process-track-uuid=3190708989122997041 --mojo-platform-channel-handle=2116 /prefetch:3"
+1,2025-11-28 03:47:16.930863300+00:00,onedrive.exe,"""onedrive.exe"" /background"
+1,2025-11-28 03:47:16.873982800+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=crashpad-handler ""--user-data-dir=c:\users\<user>\appdata\local\microsoft\edge\user data"" /prefetch:4 --monitor-self-annotation=ptype=crashpad-handler ""--database=c:\users\<user>\appdata\local\microsoft\edge\user data\crashpad"" --annotation=isofficialbuild=1 --annotation=channel= --annotation=chromium-version=142.0.7444.176 ""--annotation=exe=c:\program files (x86)\microsoft\edge\application\msedge.exe"" --annotation=plat=win64 --annotation=prod=edge --annotation=ver=142.0.3595.94 --initial-client-data=0x24c,0x250,0x254,0x248,0x25c,0x7ff97cb8db58,0x7ff97cb8db64,0x7ff97cb8db70"
+1,2025-11-28 03:47:15.949934700+00:00,microsoftedgeupdate.exe,"""c:\program files (x86)\microsoft\edgeupdate\microsoftedgeupdate.exe"" /ping pd94bwwgdmvyc2lvbj0ims4wiiblbmnvzgluzz0ivvrgltgipz48cmvxdwvzdcbwcm90b2nvbd0imy4wiib1cgrhdgvypsjpbwfoysigdxbkyxrlcnzlcnnpb249ijeumy4ymdkuosigc2hlbgxfdmvyc2lvbj0ims4zljiwos45iibpc21hy2hpbmu9ijeiihnlc3npb25pzd0iezq5revdnzg5lum4otetndrcms1cndncltzgmuy2nke2mem4nn0iihvzzxjpzd0iezvenjg0mjveltjfmkutndfeos1cnzvcltbdrdm4oduwnerdrn0iigluc3rhbgxzb3vyy2u9imnvcmuiihjlcxvlc3rpzd0iezm5nei1rdbgltlbmtgtnefeni1cqtyxlumzqumznzi3rki4oh0iigrlzhvwpsjjciigzg9tywluam9pbmvkpsiwij48ahcgbg9nawnhbf9jchvzpsi0iibwahlzbwvtb3j5psixmcigzglza190exblpsixiibzc2u9ijeiihnzzti9ijeiihnzztm9ijeiihnzc2uzpsixiibzc2u0mt0imsigc3nlndi9ijeiigf2ed0imsivpjxvcybwbgf0zm9ybt0id2luiib2zxjzaw9upsixmc4wlje5mdq1lji5njuiihnwpsiiigfyy2g9ing2ncigchjvzhvjdf90exblpsixmdeiiglzx3dpcd0imcigaxnfaw5fbg9ja2rvd25fbw9kzt0imcivpjxvzw0gchjvzhvjdf9tyw51zmfjdhvyzxi9imlubm90zwsgr21iscigchjvzhvjdf9uyw1lpsjwaxj0dwfsqm94ii8-pgv4ccbldgfnpsimcxvvddtoztaxegz4rnzvv3lkcfpzsjnmu2jvenh4l2lbytc3eedaekzwdw02tlbzpszxdw90oyivpjxhchagyxbwawq9intgm0m0rkuwmc1frkq1ltqwm0itotu2os0zothbmjbgmujbnef9iib2zxjzaw9upsixljmumja5ljkiig5lehr2zxjzaw9upsiiigxhbmc9iiigynjhbmq9ikloqlgiignsawvudd0iiibpbnn0ywxsywdlpsixiibjb2hvcnq9injyzkawljqxij48dxbkyxrly2hly2svpjxwaw5nihi9ijeiihjkpsi2ota1iibwaw5nx2zyzxnobmvzcz0ie0vcmeq5otnbltvcm0mtnem2ns1cnzezluizqzu5nkqzqtq1qn0ilz48l2fwcd48yxbwigfwcglkpsj7ntzfqje4rjgtqjawoc00q0jelui2rditoem5n0zfn0u5mdyyfsigdmvyc2lvbj0imtqyljaumzu5ns45ncigbmv4dhzlcnnpb249iiigbgfuzz0iiibicmfuzd0isu5cwcigy2xpzw50psiiigv4cgvyaw1lbnrzpsjjb25zzw50pwzhbhnliibpbnn0ywxsywdlpsixiibjb2hvcnq9injyzkawljqziibvb2jlx2luc3rhbgxfdgltzt0imtg0ndy3ndqwnzm3mdk1nte2mdyiihvwzgf0zv9jb3vudd0imsigaxnfcglubmvkx3n5c3rlbt0idhj1zsigbgfzdf9syxvuy2hfy291bnq9ijeiigxhc3rfbgf1bmnox3rpbwu9ijeznda4nzazmdiynze2mji0mcigzmlyc3rfznjlx3nlzw5fdgltzt0imtm0mdg2mjywotm5mdi5mdmwiibmaxjzdf9mcmvfc2vlbl92zxjzaw9upsixndiumc4zntk1ljk0ij48dxbkyxrly2hly2svpjxwaw5nigfjdgl2zt0imsigyt0imsigcj0imsigywq9ijy5mduiihjkpsi2ota1iibwaw5nx2zyzxnobmvzcz0iezvfodizrkvgltzbnuytndc0nc1breqwlta0rumxmdleqtlern0ilz48l2fwcd48yxbwigfwcglkpsj7rjmwmtcymjytrkuyqs00mjk1lthcreytmdbdm0e5qtdfnem1fsigdmvyc2lvbj0imtqyljaumzu5ns45ncigbmv4dhzlcnnpb249iiigbgfuzz0iiibicmfuzd0irvvxviigy2xpzw50psiiigluc3rhbgxhz2u9ijeiigluc3rhbgxkyxrlpsi2otayiibjb2hvcnq9injyzkawljq5ij48dxbkyxrly2hly2svpjxwaw5nihi9ijeiihjkpsi2ota1iibwaw5nx2zyzxnobmvzcz0iezcxoejdourelum0mketndy0ri1crjfelujemee3mji3ndc4mn0ilz48l2fwcd48l3jlcxvlc3q-"
+1,2025-11-28 03:47:15.312091500+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --no-startup-window --win-session-start"
+1,2025-11-28 03:47:14.228215300+00:00,vboxtray.exe,"""vboxtray.exe"""
+1,2025-11-28 03:47:13.445802800+00:00,microsoftedgeupdate.exe,"""c:\program files (x86)\microsoft\edgeupdate\microsoftedgeupdate.exe"" /svc"
+1,2025-11-28 03:47:13.270353100+00:00,securityhealthservice.exe,securityhealthservice.exe
+1,2025-11-28 03:47:13.145677200+00:00,securityhealthsystray.exe,"""securityhealthsystray.exe"""
+1,2025-11-28 03:47:12.947464+00:00,smartscreen.exe,smartscreen.exe -embedding
+22,2025-11-28 03:47:07.260071400+00:00,svchost.exe,
+1,2025-11-28 03:47:04.713440800+00:00,systemsettingsbroker.exe,systemsettingsbroker.exe -embedding
+1,2025-11-28 03:47:03.524225600+00:00,svchost.exe,svchost.exe -k udksvcgroup -s udkusersvc
+1,2025-11-28 03:47:03.079341100+00:00,nissrv.exe,"""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\nissrv.exe"""
+13,2025-11-28 03:47:02.820121100+00:00,services.exe,
+1,2025-11-28 03:46:57.681700800+00:00,taskhostw.exe,taskhostw.exe system
+22,2025-11-28 03:46:57.217645700+00:00,svchost.exe,
+22,2025-11-28 03:46:56.115875+00:00,spoolsv.exe,
+22,2025-11-28 03:46:56.115852100+00:00,spoolsv.exe,
+22,2025-11-28 03:46:56.115816+00:00,spoolsv.exe,
+1,2025-11-28 03:46:55.709798900+00:00,slui.exe,slui.exe -embedding
+1,2025-11-28 03:46:55.639730700+00:00,slui.exe,"""slui.exe"" ruleid=31e71c49-8da7-4a2f-ad92-45d98a1c79ba;action=autoactivate;appid=55c92734-d682-4d71-983e-d6ec3f16059f;skuid=2b1f36bb-c1cd-4306-bf5c-a0367c2d97d8;notificationinterval=1440;trigger=userlogon;sessionid=1"
+13,2025-11-28 03:46:55.588346200+00:00,msmpeng.exe,
+13,2025-11-28 03:46:55.585224300+00:00,msmpeng.exe,
+13,2025-11-28 03:46:55.585179400+00:00,msmpeng.exe,
+1,2025-11-28 03:46:55.574058300+00:00,wermgr.exe,"""wermgr.exe"" -upload"
+13,2025-11-28 03:46:55.541183300+00:00,services.exe,
+13,2025-11-28 03:46:55.540114100+00:00,msmpeng.exe,
+13,2025-11-28 03:46:55.533526300+00:00,msmpeng.exe,
+1,2025-11-28 03:46:55.167763900+00:00,svchost.exe,svchost.exe -k clipboardsvcgroup -p -s cbdhsvc
+1,2025-11-28 03:46:55.124369900+00:00,wevtutil.exe,"wevtutil.exe install-manifest ""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\microsoft-antimalware-protection.man"" ""/resourcefilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\mpclient.dll"" ""/messagefilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\mpclient.dll"" ""/parameterfilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\mpclient.dll"""
+1,2025-11-28 03:46:54.822786400+00:00,wevtutil.exe,"wevtutil.exe uninstall-manifest ""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\microsoft-antimalware-protection.man"""
+1,2025-11-28 03:46:54.256817100+00:00,wevtutil.exe,"wevtutil.exe install-manifest ""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\microsoft-antimalware-rtp.man"" ""/resourcefilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\mprtp.dll"" ""/messagefilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\mprtp.dll"" ""/parameterfilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\mprtp.dll"""
+1,2025-11-28 03:46:54.256234+00:00,explorer.exe,explorer.exe
+13,2025-11-28 03:46:54.248712100+00:00,relpost.exe,
+13,2025-11-28 03:46:54.248459500+00:00,relpost.exe,
+13,2025-11-28 03:46:54.247416500+00:00,relpost.exe,
+13,2025-11-28 03:46:54.246455800+00:00,relpost.exe,
+1,2025-11-28 03:46:54.072201+00:00,userinit.exe,userinit.exe
+1,2025-11-28 03:46:54.047472900+00:00,microsoftedgeupdate.exe,"""c:\program files (x86)\microsoft\edgeupdate\microsoftedgeupdate.exe"" /ua /installsource core"
+1,2025-11-28 03:46:53.988429200+00:00,relpost.exe,relpost.exe -s -r
+1,2025-11-28 03:46:53.921210600+00:00,svchost.exe,svchost.exe -k localservice -p -s cdpsvc
+1,2025-11-28 03:46:53.890334+00:00,wevtutil.exe,"wevtutil.exe uninstall-manifest ""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\microsoft-antimalware-rtp.man"""
+13,2025-11-28 03:46:53.584062+00:00,services.exe,
+1,2025-11-28 03:46:53.537137400+00:00,ctfmon.exe,"""ctfmon.exe"""
+1,2025-11-28 03:46:53.414361800+00:00,svchost.exe,svchost.exe -k localsystemnetworkrestricted -p -s tabletinputservice
+1,2025-11-28 03:46:53.299641+00:00,microsoftedgeupdate.exe,"""c:\program files (x86)\microsoft\edgeupdate\microsoftedgeupdate.exe"" /c"
+1,2025-11-28 03:46:53.282599100+00:00,taskhostw.exe,taskhostw.exe logon
+1,2025-11-28 03:46:53.251122500+00:00,svchost.exe,svchost.exe -k netsvcs -p -s tokenbroker
+1,2025-11-28 03:46:53.249876400+00:00,taskhostw.exe,taskhostw.exe <guid>
+1,2025-11-28 03:46:53.235746800+00:00,taskhostw.exe,taskhostw.exe
+1,2025-11-28 03:46:53.227456900+00:00,wevtutil.exe,"wevtutil.exe install-manifest ""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\microsoft-antimalware-nis.man"" ""/resourcefilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\nissrv.exe"" ""/messagefilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\nissrv.exe"" ""/parameterfilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\nissrv.exe"""
+1,2025-11-28 03:46:53.208814900+00:00,svchost.exe,svchost.exe -k localservice -p -s licensemanager
+1,2025-11-28 03:46:53.143411900+00:00,svchost.exe,svchost.exe -k unistacksvcgroup -s wpnuserservice
+1,2025-11-28 03:46:53.058207200+00:00,svchost.exe,svchost.exe -k unistacksvcgroup -s cdpusersvc
+13,2025-11-28 03:46:53.046988200+00:00,services.exe,
+13,2025-11-28 03:46:53.046795200+00:00,services.exe,
+13,2025-11-28 03:46:53.046205400+00:00,services.exe,
+13,2025-11-28 03:46:53.046124600+00:00,services.exe,
+13,2025-11-28 03:46:53.045404200+00:00,services.exe,
+13,2025-11-28 03:46:53.044956100+00:00,services.exe,
+13,2025-11-28 03:46:53.044535400+00:00,services.exe,
+13,2025-11-28 03:46:53.044049300+00:00,services.exe,
+13,2025-11-28 03:46:53.035777500+00:00,services.exe,
+13,2025-11-28 03:46:53.035701400+00:00,services.exe,
+13,2025-11-28 03:46:53.035408800+00:00,services.exe,
+13,2025-11-28 03:46:53.035078500+00:00,services.exe,
+13,2025-11-28 03:46:53.034323800+00:00,services.exe,
+13,2025-11-28 03:46:53.034254200+00:00,services.exe,
+13,2025-11-28 03:46:53.033718900+00:00,services.exe,
+13,2025-11-28 03:46:53.033642700+00:00,services.exe,
+13,2025-11-28 03:46:53.033159700+00:00,services.exe,
+13,2025-11-28 03:46:53.033085600+00:00,services.exe,
+13,2025-11-28 03:46:53.032802200+00:00,services.exe,
+13,2025-11-28 03:46:53.032700900+00:00,services.exe,
+13,2025-11-28 03:46:53.032068700+00:00,services.exe,
+13,2025-11-28 03:46:53.031606500+00:00,services.exe,
+13,2025-11-28 03:46:53.031128300+00:00,services.exe,
+13,2025-11-28 03:46:53.030717200+00:00,services.exe,
+13,2025-11-28 03:46:53.030022+00:00,services.exe,
+13,2025-11-28 03:46:53.029620600+00:00,services.exe,
+13,2025-11-28 03:46:53.029177300+00:00,services.exe,
+13,2025-11-28 03:46:53.028824700+00:00,services.exe,
+13,2025-11-28 03:46:53.028386300+00:00,services.exe,
+13,2025-11-28 03:46:53.028250700+00:00,services.exe,
+13,2025-11-28 03:46:53.027839800+00:00,services.exe,
+13,2025-11-28 03:46:53.027765100+00:00,services.exe,
+13,2025-11-28 03:46:53.023354400+00:00,services.exe,
+13,2025-11-28 03:46:53.023266100+00:00,services.exe,
+13,2025-11-28 03:46:53.021606400+00:00,services.exe,
+13,2025-11-28 03:46:53.020489100+00:00,services.exe,
+13,2025-11-28 03:46:53.017125900+00:00,services.exe,
+13,2025-11-28 03:46:53.017044200+00:00,services.exe,
+1,2025-11-28 03:46:53.001047400+00:00,sihost.exe,sihost.exe
+1,2025-11-28 03:46:52.966180200+00:00,wevtutil.exe,"wevtutil.exe uninstall-manifest ""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\microsoft-antimalware-nis.man"""
+1,2025-11-28 03:46:52.961415+00:00,slui.exe,"""slui.exe"" ruleid=31e71c49-8da7-4a2f-ad92-45d98a1c79ba;action=autoactivate;appid=55c92734-d682-4d71-983e-d6ec3f16059f;skuid=2b1f36bb-c1cd-4306-bf5c-a0367c2d97d8;notificationinterval=1440;trigger=networkavailable"
+1,2025-11-28 03:46:52.955546100+00:00,wevtutil.exe,"wevtutil.exe install-manifest ""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\microsoft-antimalware-service.man"" ""/resourcefilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\mpsvc.dll"" ""/messagefilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\mpsvc.dll"" ""/parameterfilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\mpsvc.dll"""
+1,2025-11-28 03:46:52.947750600+00:00,wevtutil.exe,"wevtutil.exe uninstall-manifest ""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\microsoft-antimalware-service.man"""
+13,2025-11-28 03:46:52.939600800+00:00,logonui.exe,
+12,2025-11-28 03:46:52.939547400+00:00,logonui.exe,
+13,2025-11-28 03:46:52.934649+00:00,logonui.exe,
+1,2025-11-28 03:46:52.933569500+00:00,svchost.exe,svchost.exe -k localservicenetworkrestricted -s rmsvc
+13,2025-11-28 03:46:52.928620+00:00,logonui.exe,
+12,2025-11-28 03:46:52.928585800+00:00,logonui.exe,
+13,2025-11-28 03:46:52.927082500+00:00,wevtutil.exe,
+13,2025-11-28 03:46:52.927024600+00:00,wevtutil.exe,
+13,2025-11-28 03:46:52.926964+00:00,wevtutil.exe,
+13,2025-11-28 03:46:52.926905300+00:00,wevtutil.exe,
+13,2025-11-28 03:46:52.926842800+00:00,wevtutil.exe,
+13,2025-11-28 03:46:52.926782700+00:00,wevtutil.exe,
+13,2025-11-28 03:46:52.926652100+00:00,wevtutil.exe,
+13,2025-11-28 03:46:52.926577900+00:00,wevtutil.exe,
+13,2025-11-28 03:46:52.926518200+00:00,wevtutil.exe,
+13,2025-11-28 03:46:52.926455600+00:00,wevtutil.exe,
+13,2025-11-28 03:46:52.926393+00:00,wevtutil.exe,
+13,2025-11-28 03:46:52.926326200+00:00,wevtutil.exe,
+13,2025-11-28 03:46:52.926244800+00:00,wevtutil.exe,
+13,2025-11-28 03:46:52.926182300+00:00,wevtutil.exe,
+1,2025-11-28 03:46:52.919234700+00:00,wevtutil.exe,"wevtutil.exe install-manifest ""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\microsoft-windows-windows defender.man"" ""/resourcefilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\mpevmsg.dll"" ""/messagefilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\mpevmsg.dll"" ""/parameterfilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\mpevmsg.dll"""
+12,2025-11-28 03:46:52.917981700+00:00,wevtutil.exe,
+1,2025-11-28 03:46:52.917666900+00:00,unsecapp.exe,unsecapp.exe -embedding
+12,2025-11-28 03:46:52.900756200+00:00,wevtutil.exe,
+1,2025-11-28 03:46:52.841787100+00:00,wevtutil.exe,"wevtutil.exe uninstall-manifest ""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\microsoft-windows-windows defender.man"""
+1,2025-11-28 03:46:52.745952400+00:00,wevtutil.exe,"wevtutil.exe install-manifest ""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\microsoft-antimalware-amfilter.man"" ""/resourcefilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\drivers\wdfilter.sys"" ""/messagefilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\drivers\wdfilter.sys"" ""/parameterfilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\drivers\wdfilter.sys"""
+1,2025-11-28 03:46:52.645720700+00:00,wevtutil.exe,"wevtutil.exe uninstall-manifest ""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\microsoft-antimalware-amfilter.man"""
+13,2025-11-28 03:46:52.622538+00:00,services.exe,
+11,2025-11-28 03:46:52.606138900+00:00,svchost.exe,
+1,2025-11-28 03:46:52.476213500+00:00,sysmon.exe,sysmon.exe
+1,2025-11-28 03:46:52.472984700+00:00,svchost.exe,svchost.exe -k localservice -p -s wdiservicehost
+1,2025-11-28 03:46:52.456292500+00:00,svchost.exe,svchost.exe -k netsvcs -p -s iphlpsvc
+1,2025-11-28 03:46:52.411939+00:00,msmpeng.exe,"""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\msmpeng.exe"""
+1,2025-11-28 03:46:52.411604200+00:00,svchost.exe,svchost.exe -k netsvcs -p -s wpnservice
+1,2025-11-28 03:46:52.408400800+00:00,svchost.exe,svchost.exe -k localsystemnetworkrestricted -p -s trkwks
+1,2025-11-28 03:46:52.407180100+00:00,svchost.exe,svchost.exe -k netsvcs -p -s lanmanserver
+1,2025-11-28 03:46:52.362574200+00:00,mpdefendercoreservice.exe,"""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\mpdefendercoreservice.exe"""
+1,2025-11-28 03:46:52.361453100+00:00,svchost.exe,svchost.exe -k localservice -p -s sstpsvc
+1,2025-11-28 03:46:52.358180900+00:00,svchost.exe,svchost.exe -k netsvcs -p -s winmgmt
+1,2025-11-28 03:46:52.357546800+00:00,svchost.exe,svchost.exe -k utcsvc -p
+1,2025-11-28 03:46:52.357123700+00:00,svchost.exe,svchost.exe -k networkservice -p -s cryptsvc
+1,2025-11-28 03:46:52.353621100+00:00,svchost.exe,svchost.exe -k localservicenonetwork -p -s dps
+1,2025-11-28 03:46:52.341296300+00:00,taskhostw.exe,taskhostw.exe network
+1,2025-11-28 03:46:51.971297700+00:00,svchost.exe,svchost.exe -k networkservice -p -s lanmanworkstation
+1,2025-11-28 03:46:51.969983600+00:00,svchost.exe,svchost.exe -k localservicenonetworkfirewall -p
+1,2025-11-28 03:46:51.959571500+00:00,spoolsv.exe,spoolsv.exe
+1,2025-11-28 03:46:51.951170200+00:00,taskhostw.exe,taskhostw.exe
+1,2025-11-28 03:46:51.950369600+00:00,svchost.exe,svchost.exe -k netsvcs -p -s shellhwdetection
+1,2025-11-28 03:46:51.939030600+00:00,wermgr.exe,"""wermgr.exe"" -upload"
+1,2025-11-28 03:46:51.938621300+00:00,svchost.exe,svchost.exe -k localservicenetworkrestricted -p
+1,2025-11-28 03:46:51.938191300+00:00,svchost.exe,svchost.exe -k localservicenetworkrestricted -p
+1,2025-11-28 03:46:51.934060600+00:00,svchost.exe,svchost.exe -k appmodel -p -s staterepository
+1,2025-11-28 03:46:51.931774400+00:00,svchost.exe,svchost.exe -k localservicenetworkrestricted -p -s winhttpautoproxysvc
+1,2025-11-28 03:46:51.931221500+00:00,svchost.exe,svchost.exe -k networkservice -p -s dnscache
+1,2025-11-28 03:46:51.927520600+00:00,svchost.exe,svchost.exe -k localservicenetworkrestricted -p
+13,2025-11-28 03:46:51.914303400+00:00,svchost.exe,
+1,2025-11-28 03:46:51.910733900+00:00,dxgiadaptercache.exe,"""dxgiadaptercache.exe"""
+1,2025-11-28 03:46:51.910343500+00:00,svchost.exe,svchost.exe -k localservice -p -s fontcache
+1,2025-11-28 03:46:51.910027700+00:00,svchost.exe,svchost.exe -k localsystemnetworkrestricted -p -s audioendpointbuilder
+1,2025-11-28 03:46:51.908528400+00:00,svchost.exe,svchost.exe -k netsvcs -p -s sens
+1,2025-11-28 03:46:51.908130300+00:00,svchost.exe,svchost.exe -k localservice -p -s netprofm
+1,2025-11-28 03:46:51.907517100+00:00,taskhostw.exe,taskhostw.exe exploitguardpolicy
+1,2025-11-28 03:46:51.906825+00:00,svchost.exe,svchost.exe -k netsvcs -p -s themes
+1,2025-11-28 03:46:51.905332500+00:00,svchost.exe,svchost.exe -k localsystemnetworkrestricted -p -s sysmain
+1,2025-11-28 03:46:51.904523700+00:00,svchost.exe,svchost.exe -k localservice -p -s eventsystem
+1,2025-11-28 03:46:51.903622800+00:00,svchost.exe,svchost.exe -k networkservice -p -s nlasvc
+1,2025-11-28 03:46:51.884726400+00:00,vboxservice.exe,vboxservice.exe
+1,2025-11-28 03:46:51.882239800+00:00,svchost.exe,svchost.exe -k localservicenetworkrestricted -p -s dhcp
+1,2025-11-28 03:46:51.881803900+00:00,svchost.exe,svchost.exe -k localservice -p -s dispbrokerdesktopsvc
+1,2025-11-28 03:46:51.881498600+00:00,svchost.exe,svchost.exe -k netsvcs -p -s usermanager
+1,2025-11-28 03:46:51.879897400+00:00,upfc.exe,upfc.exe /launchtype boot /cv p38ofch0puaqtf+z3fx86w.0
+1,2025-11-28 03:46:51.877342500+00:00,svchost.exe,svchost.exe -k localservice -p -s nsi
+11,2025-11-28 03:46:51.876160100+00:00,svchost.exe,
+1,2025-11-28 03:46:51.875738600+00:00,svchost.exe,svchost.exe -k localservice -p
+1,2025-11-28 03:46:51.874885600+00:00,svchost.exe,svchost.exe -k netsvcs -p -s profsvc
+1,2025-11-28 03:46:51.874235700+00:00,svchost.exe,svchost.exe -k netsvcs -p -s schedule
+1,2025-11-28 03:46:51.873438500+00:00,svchost.exe,svchost.exe -k localservicenetworkrestricted -p -s eventlog
+1,2025-11-28 03:46:51.872474400+00:00,svchost.exe,svchost.exe -k localservicenetworkrestricted -p -s lmhosts
+1,2025-11-28 03:46:51.867726700+00:00,svchost.exe,svchost.exe -k localservicenetworkrestricted -p -s timebrokersvc
+1,2025-11-28 03:46:51.865549400+00:00,svchost.exe,svchost.exe -k localservicenonetwork -p
+1,2025-11-28 03:46:51.862283600+00:00,svchost.exe,svchost.exe -k netsvcs -p -s dsmsvc
+1,2025-11-28 03:46:51.861500200+00:00,svchost.exe,svchost.exe -k netsvcs -p -s gpsvc
+1,2025-11-28 03:46:51.854716100+00:00,logonui.exe,"""logonui.exe"" /flags:0x2 /state0:0xa3bdb055 /state1:0x41c64e6d"
+1,2025-11-28 03:46:51.834966500+00:00,dwm.exe,"""dwm.exe"""
+1,2025-11-28 03:46:51.811345100+00:00,svchost.exe,svchost.exe -k dcomlaunch -p -s lsm
+1,2025-11-28 03:46:51.810676300+00:00,svchost.exe,svchost.exe -k rpcss -p
+1,2025-11-28 03:46:51.807697100+00:00,svchost.exe,svchost.exe -k dcomlaunch -p
+13,2025-11-28 03:46:51.807192600+00:00,lsass.exe,
+1,2025-11-28 03:46:51.800199300+00:00,lsass.exe,lsass.exe
+1,2025-11-28 03:46:51.799815100+00:00,services.exe,services.exe
+1,2025-11-28 03:46:51.799387+00:00,winlogon.exe,winlogon.exe
+1,2025-11-28 03:46:51.769975500+00:00,csrss.exe,"%%systemroot%%\system32\csrss.exe objectdirectory=\windows sharedsection=1024,20480,768 windows=on subsystemtype=windows serverdll=basesrv,1 serverdll=winsrv:userserverdllinitialization,3 serverdll=sxssrv,4 profilecontrol=off maxrequestthreads=16"
+1,2025-11-28 03:46:51.766017600+00:00,wininit.exe,wininit.exe
+1,2025-11-28 03:46:51.764750600+00:00,smss.exe,\systemroot\system32\smss.exe 000000c0 00000084
+1,2025-11-28 03:46:51.760089400+00:00,csrss.exe,"%%systemroot%%\system32\csrss.exe objectdirectory=\windows sharedsection=1024,20480,768 windows=on subsystemtype=windows serverdll=basesrv,1 serverdll=winsrv:userserverdllinitialization,3 serverdll=sxssrv,4 profilecontrol=off maxrequestthreads=16"
+1,2025-11-28 03:46:51.755829700+00:00,smss.exe,\systemroot\system32\smss.exe 000000a0 00000084
+13,2025-11-28 03:46:51.723216200+00:00,system,
+13,2025-11-28 03:46:51.722982200+00:00,system,
+13,2025-11-28 03:46:51.722715200+00:00,system,
+1,2025-11-27 07:44:15.162215500+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=utility --utility-sub-type=chrome.mojom.utilwin --lang=en-us --service-sandbox-type=none --message-loop-type-ui --always-read-main-dll --metrics-shmem-handle=5536,i,1108493709862539862,9908085549151458602,524288 --field-trial-handle=2148,i,10184792317944459887,9814511563195900357,262144 --variations-seed-version --trace-process-track-uuid=3190708998493415531 --mojo-platform-channel-handle=5952 /prefetch:8"
+1,2025-11-27 07:44:15.151732300+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=utility --utility-sub-type=chrome.mojom.utilwin --lang=en-us --service-sandbox-type=none --message-loop-type-ui --always-read-main-dll --metrics-shmem-handle=5460,i,10406159002881401200,9787099582063259603,524288 --field-trial-handle=2148,i,10184792317944459887,9814511563195900357,262144 --variations-seed-version --trace-process-track-uuid=3190708997556373682 --mojo-platform-channel-handle=5540 /prefetch:8"
+1,2025-11-27 07:44:15.135936300+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=utility --utility-sub-type=chrome.mojom.utilwin --lang=en-us --service-sandbox-type=none --message-loop-type-ui --always-read-main-dll --metrics-shmem-handle=5516,i,2934506540131060049,6706221179496863058,524288 --field-trial-handle=2148,i,10184792317944459887,9814511563195900357,262144 --variations-seed-version --trace-process-track-uuid=3190708996619331833 --mojo-platform-channel-handle=5896 /prefetch:8"
+1,2025-11-27 07:44:04.186017500+00:00,taskmgr.exe,"""taskmgr.exe"" /2"
+1,2025-11-27 07:44:04.034833900+00:00,consent.exe,consent.exe 7048 316 000001a041437fa0
+1,2025-11-27 07:44:03.890453700+00:00,taskmgr.exe,"""taskmgr.exe"" /2"
+1,2025-11-27 07:44:03.722864500+00:00,launchtm.exe,launchtm.exe /2
+1,2025-11-27 07:43:51.693091100+00:00,wlrmdr.exe,-c -s 0 -f 0 -t empty -m empty -a 0 -u empty
+3,2025-11-27 07:43:46.435526300+00:00,onedrive.exe,
+3,2025-11-27 07:43:46.435516300+00:00,onedrive.exe,
+3,2025-11-27 07:43:45.191982800+00:00,onedrive.exe,
+3,2025-11-27 07:43:45.191970900+00:00,onedrive.exe,
+1,2025-11-27 07:43:44.635100700+00:00,svchost.exe,svchost.exe -k netsvcs -p -s lfsvc
+22,2025-11-27 07:43:44.452360800+00:00,msedge.exe,
+1,2025-11-27 07:43:44.370371600+00:00,identity_helper.exe,"""c:\program files (x86)\microsoft\edge\application\142.0.3595.94\identity_helper.exe"" --type=utility --utility-sub-type=winrt_app_id.mojom.winrtappidservice --lang=en-us --service-sandbox-type=none --always-read-main-dll --metrics-shmem-handle=5460,i,8754811589181655148,11532661396162530567,524288 --field-trial-handle=2148,i,10184792317944459887,9814511563195900357,262144 --variations-seed-version --trace-process-track-uuid=3190708995682289984 --mojo-platform-channel-handle=5464 /prefetch:8"
+1,2025-11-27 07:43:44.325196500+00:00,identity_helper.exe,"""c:\program files (x86)\microsoft\edge\application\142.0.3595.94\identity_helper.exe"" --type=utility --utility-sub-type=winrt_app_id.mojom.winrtappidservice --lang=en-us --service-sandbox-type=none --always-read-main-dll --metrics-shmem-handle=5460,i,8754811589181655148,11532661396162530567,524288 --field-trial-handle=2148,i,10184792317944459887,9814511563195900357,262144 --variations-seed-version --trace-process-track-uuid=3190708995682289984 --mojo-platform-channel-handle=5464 /prefetch:8"
+1,2025-11-27 07:43:43.812790600+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=utility --utility-sub-type=asset_store.mojom.assetstoreservice --lang=en-us --service-sandbox-type=asset_store_service --always-read-main-dll --metrics-shmem-handle=4768,i,14652520621273951048,17093199796715853186,524288 --field-trial-handle=2148,i,10184792317944459887,9814511563195900357,262144 --variations-seed-version --trace-process-track-uuid=3190708993808206286 --mojo-platform-channel-handle=4796 /prefetch:8"
+1,2025-11-27 07:43:43.810602600+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=utility --utility-sub-type=entity_extraction_service.mojom.extractor --lang=en-us --service-sandbox-type=entity_extraction --onnx-enabled-for-ee --always-read-main-dll --metrics-shmem-handle=4728,i,14070090438267177557,6296728380096909691,524288 --field-trial-handle=2148,i,10184792317944459887,9814511563195900357,262144 --variations-seed-version --trace-process-track-uuid=3190708992871164437 --mojo-platform-channel-handle=4736 /prefetch:8"
+13,2025-11-27 07:43:43.286779700+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.286742100+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.286556200+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.286519800+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.285502+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.283938800+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.273198+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.273148700+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.273097600+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.273028100+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.272978600+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.272933800+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.272888800+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.272842100+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.272795700+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.272753700+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.272710+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.272662500+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.271881200+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.271780100+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.271063100+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.270712500+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.270416400+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.270355700+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.269855600+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.269809400+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.269056400+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.269009+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.268688100+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.268629300+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.267321800+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.266999500+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.266570400+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.266522200+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.266222900+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.266175600+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.265871500+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.265814200+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.265277800+00:00,onedrive.exe,
+13,2025-11-27 07:43:43.265229900+00:00,onedrive.exe,
+1,2025-11-27 07:43:42.679745500+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=utility --utility-sub-type=storage.mojom.storageservice --lang=en-us --service-sandbox-type=service --always-read-main-dll --metrics-shmem-handle=2560,i,3096995624356852551,4574823178626698649,524288 --field-trial-handle=2148,i,10184792317944459887,9814511563195900357,262144 --variations-seed-version --trace-process-track-uuid=3190708990060038890 --mojo-platform-channel-handle=2544 /prefetch:8"
+1,2025-11-27 07:43:42.532243200+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=gpu-process --no-pre-read-main-dll --gpu-preferences=saaaaaaaaadgaaaeaaaaaaaaaaaaagaaaqaaaaaaaaaaaaaaaaaaaaiaaaaaaaaaaaaaaaaaaaaqaaaaaaaaabaaaaaaaaaacaaaaaaaaaaiaaaaaaaaaa== --always-read-main-dll --metrics-shmem-handle=1752,i,11149168164065961114,6180118995722578010,262144 --field-trial-handle=2148,i,10184792317944459887,9814511563195900357,262144 --variations-seed-version --trace-process-track-uuid=3190708988185955192 --mojo-platform-channel-handle=2116 /prefetch:2"
+1,2025-11-27 07:43:42.531785500+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=utility --utility-sub-type=network.mojom.networkservice --lang=en-us --service-sandbox-type=none --no-pre-read-main-dll --always-read-main-dll --metrics-shmem-handle=1920,i,18359994407430371173,9804777321794135092,524288 --field-trial-handle=2148,i,10184792317944459887,9814511563195900357,262144 --variations-seed-version --trace-process-track-uuid=3190708989122997041 --mojo-platform-channel-handle=2268 /prefetch:3"
+1,2025-11-27 07:43:42.427445300+00:00,elevation_service.exe,"""c:\program files (x86)\microsoft\edge\application\142.0.3595.94\elevation_service.exe"""
+1,2025-11-27 07:43:42.023321300+00:00,onedrive.exe,"""onedrive.exe"" /background"
+1,2025-11-27 07:43:41.973046+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=crashpad-handler ""--user-data-dir=c:\users\<user>\appdata\local\microsoft\edge\user data"" /prefetch:4 --monitor-self-annotation=ptype=crashpad-handler ""--database=c:\users\<user>\appdata\local\microsoft\edge\user data\crashpad"" --annotation=isofficialbuild=1 --annotation=channel= --annotation=chromium-version=142.0.7444.176 ""--annotation=exe=c:\program files (x86)\microsoft\edge\application\msedge.exe"" --annotation=plat=win64 --annotation=prod=edge --annotation=ver=142.0.3595.94 --initial-client-data=0x250,0x254,0x258,0x24c,0x260,0x7ffae0f1db58,0x7ffae0f1db64,0x7ffae0f1db70"
+1,2025-11-27 07:43:40.720444500+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --no-startup-window --win-session-start"
+1,2025-11-27 07:43:40.718341100+00:00,mmc.exe,"""mmc.exe"" ""c:\windows\system32\eventvwr.msc"""
+1,2025-11-27 07:43:40.618973100+00:00,eventvwr.exe,"""eventvwr.exe"""
+1,2025-11-27 07:43:39.032937600+00:00,consent.exe,consent.exe 7048 318 000001a04142eb10
+1,2025-11-27 07:43:38.884702200+00:00,eventvwr.exe,"""eventvwr.exe"""
+1,2025-11-27 07:43:38.881458300+00:00,vboxtray.exe,"""vboxtray.exe"""
+1,2025-11-27 07:43:37.637388800+00:00,securityhealthservice.exe,securityhealthservice.exe
+1,2025-11-27 07:43:37.545632200+00:00,securityhealthsystray.exe,"""securityhealthsystray.exe"""
+1,2025-11-27 07:43:37.416241200+00:00,smartscreen.exe,smartscreen.exe -embedding
+22,2025-11-27 07:43:25.635783300+00:00,svchost.exe,
+22,2025-11-27 07:43:25.635751400+00:00,spoolsv.exe,
+22,2025-11-27 07:43:25.635735700+00:00,spoolsv.exe,
+1,2025-11-27 07:43:25.598162200+00:00,microsoftedgeupdate.exe,"""c:\program files (x86)\microsoft\edgeupdate\microsoftedgeupdate.exe"" /ua /installsource core"
+1,2025-11-27 07:43:25.247413+00:00,svchost.exe,svchost.exe -k clipboardsvcgroup -p -s cbdhsvc
+1,2025-11-27 07:43:25.118837500+00:00,slui.exe,slui.exe -embedding
+1,2025-11-27 07:43:25.053577100+00:00,slui.exe,"""slui.exe"" ruleid=31e71c49-8da7-4a2f-ad92-45d98a1c79ba;action=autoactivate;appid=55c92734-d682-4d71-983e-d6ec3f16059f;skuid=2b1f36bb-c1cd-4306-bf5c-a0367c2d97d8;notificationinterval=1440;trigger=userlogon;sessionid=1"
+22,2025-11-27 07:43:24.822992100+00:00,spoolsv.exe,
+1,2025-11-27 07:43:24.660422200+00:00,explorer.exe,explorer.exe
+1,2025-11-27 07:43:24.522555200+00:00,userinit.exe,userinit.exe
+1,2025-11-27 07:43:24.522245+00:00,svchost.exe,svchost.exe -k localservice -p -s cdpsvc
+13,2025-11-27 07:43:24.415470+00:00,services.exe,
+1,2025-11-27 07:43:24.410470100+00:00,ctfmon.exe,"""ctfmon.exe"""
+1,2025-11-27 07:43:24.358971100+00:00,svchost.exe,svchost.exe -k localsystemnetworkrestricted -p -s tabletinputservice
+1,2025-11-27 07:43:24.329689+00:00,taskhostw.exe,taskhostw.exe
+1,2025-11-27 07:43:24.249310400+00:00,microsoftedgeupdate.exe,"""c:\program files (x86)\microsoft\edgeupdate\microsoftedgeupdate.exe"" /c"
+1,2025-11-27 07:43:24.240983400+00:00,taskhostw.exe,taskhostw.exe <guid>
+1,2025-11-27 07:43:24.228141500+00:00,taskhostw.exe,taskhostw.exe user
+1,2025-11-27 07:43:24.197346600+00:00,svchost.exe,svchost.exe -k unistacksvcgroup -s wpnuserservice
+1,2025-11-27 07:43:24.169164100+00:00,svchost.exe,svchost.exe -k unistacksvcgroup -s cdpusersvc
+13,2025-11-27 07:43:24.163713700+00:00,services.exe,
+13,2025-11-27 07:43:24.163620800+00:00,services.exe,
+13,2025-11-27 07:43:24.161450+00:00,services.exe,
+13,2025-11-27 07:43:24.161395300+00:00,services.exe,
+13,2025-11-27 07:43:24.161035700+00:00,services.exe,
+13,2025-11-27 07:43:24.160983200+00:00,services.exe,
+13,2025-11-27 07:43:24.159837900+00:00,services.exe,
+13,2025-11-27 07:43:24.159769500+00:00,services.exe,
+13,2025-11-27 07:43:24.155342800+00:00,services.exe,
+13,2025-11-27 07:43:24.155286600+00:00,services.exe,
+13,2025-11-27 07:43:24.153038900+00:00,services.exe,
+13,2025-11-27 07:43:24.152976900+00:00,services.exe,
+13,2025-11-27 07:43:24.150648600+00:00,services.exe,
+13,2025-11-27 07:43:24.150595100+00:00,services.exe,
+13,2025-11-27 07:43:24.148320300+00:00,services.exe,
+13,2025-11-27 07:43:24.148227400+00:00,services.exe,
+13,2025-11-27 07:43:24.146189300+00:00,services.exe,
+13,2025-11-27 07:43:24.146007600+00:00,services.exe,
+13,2025-11-27 07:43:24.141250700+00:00,services.exe,
+13,2025-11-27 07:43:24.140783700+00:00,services.exe,
+13,2025-11-27 07:43:24.137718200+00:00,services.exe,
+13,2025-11-27 07:43:24.136492100+00:00,services.exe,
+13,2025-11-27 07:43:24.133797100+00:00,services.exe,
+13,2025-11-27 07:43:24.133732100+00:00,services.exe,
+13,2025-11-27 07:43:24.132653100+00:00,services.exe,
+13,2025-11-27 07:43:24.132435300+00:00,services.exe,
+13,2025-11-27 07:43:24.129726100+00:00,services.exe,
+13,2025-11-27 07:43:24.129098600+00:00,services.exe,
+13,2025-11-27 07:43:24.126731400+00:00,services.exe,
+13,2025-11-27 07:43:24.126564100+00:00,services.exe,
+13,2025-11-27 07:43:24.122878900+00:00,services.exe,
+13,2025-11-27 07:43:24.122642800+00:00,services.exe,
+13,2025-11-27 07:43:24.116985400+00:00,services.exe,
+13,2025-11-27 07:43:24.115245200+00:00,services.exe,
+13,2025-11-27 07:43:24.110275+00:00,services.exe,
+13,2025-11-27 07:43:24.110212900+00:00,services.exe,
+1,2025-11-27 07:43:24.108876600+00:00,sihost.exe,sihost.exe
+13,2025-11-27 07:43:24.104455500+00:00,services.exe,
+13,2025-11-27 07:43:24.104346200+00:00,services.exe,
+13,2025-11-27 07:43:23.861199400+00:00,logonui.exe,
+12,2025-11-27 07:43:23.861174400+00:00,logonui.exe,
+13,2025-11-27 07:43:23.852247900+00:00,logonui.exe,
+1,2025-11-27 07:43:23.438943900+00:00,svchost.exe,svchost.exe -k localservicenetworkrestricted -s rmsvc
+13,2025-11-27 07:43:23.351871+00:00,logonui.exe,
+12,2025-11-27 07:43:23.351846+00:00,logonui.exe,
+1,2025-11-27 07:43:23.082460200+00:00,svchost.exe,svchost.exe -k netsvcs -p -s tokenbroker
+1,2025-11-27 07:43:22.891419500+00:00,tiworker.exe,tiworker.exe -embedding
+13,2025-11-27 07:43:22.482882600+00:00,trustedinstaller.exe,
+22,2025-11-27 07:43:10.327032800+00:00,svchost.exe,
+1,2025-11-27 07:43:05.389366600+00:00,nissrv.exe,"""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\nissrv.exe"""
+13,2025-11-27 07:43:05.248633200+00:00,services.exe,
+13,2025-11-27 07:43:02.184896700+00:00,msmpeng.exe,
+13,2025-11-27 07:43:02.184869500+00:00,msmpeng.exe,
+13,2025-11-27 07:43:02.184838300+00:00,msmpeng.exe,
+13,2025-11-27 07:43:02.158904400+00:00,services.exe,
+13,2025-11-27 07:43:02.154217100+00:00,msmpeng.exe,
+13,2025-11-27 07:43:02.150836200+00:00,msmpeng.exe,
+1,2025-11-27 07:43:01.960866200+00:00,wevtutil.exe,"wevtutil.exe install-manifest ""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\microsoft-antimalware-protection.man"" ""/resourcefilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\mpclient.dll"" ""/messagefilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\mpclient.dll"" ""/parameterfilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\mpclient.dll"""
+1,2025-11-27 07:43:01.836598200+00:00,wevtutil.exe,"wevtutil.exe uninstall-manifest ""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\microsoft-antimalware-protection.man"""
+1,2025-11-27 07:43:01.687068700+00:00,wevtutil.exe,"wevtutil.exe install-manifest ""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\microsoft-antimalware-rtp.man"" ""/resourcefilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\mprtp.dll"" ""/messagefilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\mprtp.dll"" ""/parameterfilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\mprtp.dll"""
+1,2025-11-27 07:43:01.588180600+00:00,wevtutil.exe,"wevtutil.exe uninstall-manifest ""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\microsoft-antimalware-rtp.man"""
+1,2025-11-27 07:43:01.452518500+00:00,wevtutil.exe,"wevtutil.exe install-manifest ""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\microsoft-antimalware-nis.man"" ""/resourcefilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\nissrv.exe"" ""/messagefilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\nissrv.exe"" ""/parameterfilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\nissrv.exe"""
+1,2025-11-27 07:43:00.970997900+00:00,wevtutil.exe,"wevtutil.exe uninstall-manifest ""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\microsoft-antimalware-nis.man"""
+1,2025-11-27 07:43:00.791243700+00:00,wevtutil.exe,"wevtutil.exe install-manifest ""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\microsoft-antimalware-service.man"" ""/resourcefilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\mpsvc.dll"" ""/messagefilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\mpsvc.dll"" ""/parameterfilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\mpsvc.dll"""
+1,2025-11-27 07:43:00.668205300+00:00,wevtutil.exe,"wevtutil.exe uninstall-manifest ""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\microsoft-antimalware-service.man"""
+13,2025-11-27 07:43:00.067090500+00:00,wevtutil.exe,
+13,2025-11-27 07:43:00.066619200+00:00,wevtutil.exe,
+13,2025-11-27 07:43:00.066570+00:00,wevtutil.exe,
+13,2025-11-27 07:43:00.066522200+00:00,wevtutil.exe,
+13,2025-11-27 07:43:00.066471800+00:00,wevtutil.exe,
+13,2025-11-27 07:43:00.066418700+00:00,wevtutil.exe,
+13,2025-11-27 07:43:00.066052800+00:00,wevtutil.exe,
+13,2025-11-27 07:43:00.065169900+00:00,wevtutil.exe,
+13,2025-11-27 07:43:00.065112300+00:00,wevtutil.exe,
+13,2025-11-27 07:43:00.064180900+00:00,wevtutil.exe,
+13,2025-11-27 07:43:00.063949+00:00,wevtutil.exe,
+13,2025-11-27 07:43:00.063896700+00:00,wevtutil.exe,
+13,2025-11-27 07:43:00.063843400+00:00,wevtutil.exe,
+13,2025-11-27 07:43:00.063778700+00:00,wevtutil.exe,
+1,2025-11-27 07:42:59.895977300+00:00,wevtutil.exe,"wevtutil.exe install-manifest ""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\microsoft-windows-windows defender.man"" ""/resourcefilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\mpevmsg.dll"" ""/messagefilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\mpevmsg.dll"" ""/parameterfilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\mpevmsg.dll"""
+1,2025-11-27 07:42:59.890287500+00:00,svchost.exe,svchost.exe -k localservice -p -s licensemanager
+12,2025-11-27 07:42:59.855869500+00:00,wevtutil.exe,
+12,2025-11-27 07:42:59.769244100+00:00,wevtutil.exe,
+1,2025-11-27 07:42:59.556919300+00:00,wevtutil.exe,"wevtutil.exe uninstall-manifest ""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\microsoft-windows-windows defender.man"""
+1,2025-11-27 07:42:59.539031300+00:00,slui.exe,"""slui.exe"" ruleid=31e71c49-8da7-4a2f-ad92-45d98a1c79ba;action=autoactivate;appid=55c92734-d682-4d71-983e-d6ec3f16059f;skuid=2b1f36bb-c1cd-4306-bf5c-a0367c2d97d8;notificationinterval=1440;trigger=networkavailable"
+1,2025-11-27 07:42:59.247823400+00:00,wevtutil.exe,"wevtutil.exe install-manifest ""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\microsoft-antimalware-amfilter.man"" ""/resourcefilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\drivers\wdfilter.sys"" ""/messagefilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\drivers\wdfilter.sys"" ""/parameterfilepath:c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\drivers\wdfilter.sys"""
+1,2025-11-27 07:42:58.928134900+00:00,wevtutil.exe,"wevtutil.exe uninstall-manifest ""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\microsoft-antimalware-amfilter.man"""
+1,2025-11-27 07:42:58.927169200+00:00,mpdefendercoreservice.exe,"""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\mpdefendercoreservice.exe"""
+13,2025-11-27 07:42:58.925992200+00:00,services.exe,
+1,2025-11-27 07:42:58.591296500+00:00,unsecapp.exe,unsecapp.exe -embedding
+13,2025-11-27 07:42:58.536940600+00:00,svchost.exe,
+13,2025-11-27 07:42:58.526060700+00:00,services.exe,
+11,2025-11-27 07:42:58.506287700+00:00,svchost.exe,
+1,2025-11-27 07:42:58.379320800+00:00,svchost.exe,svchost.exe -k localservice -p -s wdiservicehost
+1,2025-11-27 07:42:58.362236400+00:00,svchost.exe,svchost.exe -k netsvcs -p -s iphlpsvc
+1,2025-11-27 07:42:58.361387600+00:00,taskhostw.exe,taskhostw.exe
+1,2025-11-27 07:42:58.360817200+00:00,sysmon.exe,sysmon.exe
+1,2025-11-27 07:42:58.355319700+00:00,svchost.exe,svchost.exe -k netsvcs -p -s lanmanserver
+1,2025-11-27 07:42:58.341621700+00:00,svchost.exe,svchost.exe -k networkservice -p -s cryptsvc
+1,2025-11-27 07:42:58.338873800+00:00,svchost.exe,svchost.exe -k netsvcs -p -s wpnservice
+1,2025-11-27 07:42:58.338504300+00:00,svchost.exe,svchost.exe -k netsvcs -p -s winmgmt
+1,2025-11-27 07:42:58.337958200+00:00,svchost.exe,svchost.exe -k localsystemnetworkrestricted -p -s trkwks
+1,2025-11-27 07:42:58.337634300+00:00,svchost.exe,svchost.exe -k utcsvc -p
+1,2025-11-27 07:42:58.337108100+00:00,svchost.exe,svchost.exe -k localservice -p -s sstpsvc
+1,2025-11-27 07:42:58.336776900+00:00,svchost.exe,svchost.exe -k localservicenonetwork -p -s dps
+1,2025-11-27 07:42:58.334702800+00:00,mpdefendercoreservice.exe,"""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\mpdefendercoreservice.exe"""
+1,2025-11-27 07:42:58.328096400+00:00,msmpeng.exe,"""c:\programdata\microsoft\windows defender\platform\4.18.25100.9008-0\msmpeng.exe"""
+1,2025-11-27 07:42:58.176727900+00:00,dxgiadaptercache.exe,"""dxgiadaptercache.exe"""
+1,2025-11-27 07:42:58.175137900+00:00,taskhostw.exe,taskhostw.exe network
+1,2025-11-27 07:42:58.127654200+00:00,cliprenew.exe,"""cliprenew.exe"" -e"
+1,2025-11-27 07:42:58.117925+00:00,svchost.exe,svchost.exe -k networkservice -p -s lanmanworkstation
+1,2025-11-27 07:42:58.106822200+00:00,svchost.exe,svchost.exe -k localservicenonetworkfirewall -p
+1,2025-11-27 07:42:58.105552500+00:00,spoolsv.exe,spoolsv.exe
+1,2025-11-27 07:42:58.104048500+00:00,wermgr.exe,"""wermgr.exe"" -upload"
+1,2025-11-27 07:42:58.103554100+00:00,svchost.exe,svchost.exe -k netsvcs -p -s shellhwdetection
+1,2025-11-27 07:42:58.102868300+00:00,svchost.exe,svchost.exe -k localservicenetworkrestricted -p -s winhttpautoproxysvc
+1,2025-11-27 07:42:58.101875800+00:00,svchost.exe,svchost.exe -k localservicenetworkrestricted -p
+1,2025-11-27 07:42:58.100749600+00:00,svchost.exe,svchost.exe -k appmodel -p -s staterepository
+1,2025-11-27 07:42:58.100105600+00:00,svchost.exe,svchost.exe -k localservicenetworkrestricted -p
+1,2025-11-27 07:42:58.098506700+00:00,svchost.exe,svchost.exe -k networkservice -p -s dnscache
+1,2025-11-27 07:42:58.065149900+00:00,svchost.exe,svchost.exe -k localservicenetworkrestricted -p
+13,2025-11-27 07:42:58.060645500+00:00,svchost.exe,
+1,2025-11-27 07:42:58.059241400+00:00,svchost.exe,svchost.exe -k netsvcs -p -s usermanager
+1,2025-11-27 07:42:58.048880100+00:00,taskhostw.exe,taskhostw.exe exploitguardpolicy
+1,2025-11-27 07:42:58.043637+00:00,tiworker.exe,tiworker.exe -embedding
+13,2025-11-27 07:42:58.043214500+00:00,trustedinstaller.exe,
+1,2025-11-27 07:42:58.043066500+00:00,svchost.exe,svchost.exe -k localservice -p -s fontcache
+1,2025-11-27 07:42:58.042718800+00:00,svchost.exe,svchost.exe -k localsystemnetworkrestricted -p -s audioendpointbuilder
+1,2025-11-27 07:42:58.041901500+00:00,svchost.exe,svchost.exe -k netsvcs -p -s sens
+1,2025-11-27 07:42:58.041558900+00:00,svchost.exe,svchost.exe -k localservice -p -s netprofm
+11,2025-11-27 07:42:58.041051400+00:00,svchost.exe,
+1,2025-11-27 07:42:58.040946200+00:00,trustedinstaller.exe,trustedinstaller.exe
+1,2025-11-27 07:42:58.040419200+00:00,svchost.exe,svchost.exe -k netsvcs -p -s dsmsvc
+1,2025-11-27 07:42:58.040036300+00:00,svchost.exe,svchost.exe -k netsvcs -p -s themes
+1,2025-11-27 07:42:58.039692800+00:00,svchost.exe,svchost.exe -k localsystemnetworkrestricted -p -s sysmain
+1,2025-11-27 07:42:58.039236400+00:00,svchost.exe,svchost.exe -k localservice -p -s eventsystem
+1,2025-11-27 07:42:58.038190800+00:00,svchost.exe,svchost.exe -k netsvcs -p -s profsvc
+1,2025-11-27 07:42:58.033880200+00:00,svchost.exe,svchost.exe -k networkservice -p -s nlasvc
+1,2025-11-27 07:42:58.030525500+00:00,vboxservice.exe,vboxservice.exe
+1,2025-11-27 07:42:58.017628900+00:00,svchost.exe,svchost.exe -k netsvcs -p -s schedule
+1,2025-11-27 07:42:58.016684500+00:00,svchost.exe,svchost.exe -k localservice -p -s dispbrokerdesktopsvc
+1,2025-11-27 07:42:58.015107100+00:00,svchost.exe,svchost.exe -k netsvcs -p -s gpsvc
+1,2025-11-27 07:42:58.014283600+00:00,svchost.exe,svchost.exe -k localservicenetworkrestricted -p -s dhcp
+1,2025-11-27 07:42:58.012971700+00:00,svchost.exe,svchost.exe -k localservice -p -s nsi
+1,2025-11-27 07:42:58.011908100+00:00,upfc.exe,upfc.exe /launchtype boot /cv o3ucppvdt0mbrqk6unaafq.0
+1,2025-11-27 07:42:58.010190500+00:00,svchost.exe,svchost.exe -k localservice -p
+1,2025-11-27 07:42:58.009856100+00:00,svchost.exe,svchost.exe -k localservicenetworkrestricted -p -s eventlog
+1,2025-11-27 07:42:58.009164900+00:00,svchost.exe,svchost.exe -k localservicenetworkrestricted -p -s timebrokersvc
+1,2025-11-27 07:42:58.008618600+00:00,svchost.exe,svchost.exe -k localservicenetworkrestricted -p -s lmhosts
+1,2025-11-27 07:42:58.007109500+00:00,svchost.exe,svchost.exe -k localservicenonetwork -p
+1,2025-11-27 07:42:57.972852200+00:00,dwm.exe,"""dwm.exe"""
+1,2025-11-27 07:42:57.972089400+00:00,logonui.exe,"""logonui.exe"" /flags:0x2 /state0:0xa3bd5855 /state1:0x41c64e6d"
+1,2025-11-27 07:42:57.969833600+00:00,svchost.exe,svchost.exe -k dcomlaunch -p -s lsm
+1,2025-11-27 07:42:57.962830400+00:00,svchost.exe,svchost.exe -k rpcss -p
+1,2025-11-27 07:42:57.950918300+00:00,svchost.exe,svchost.exe -k dcomlaunch -p
+13,2025-11-27 07:42:57.949493900+00:00,lsass.exe,
+1,2025-11-27 07:42:57.925643100+00:00,lsass.exe,lsass.exe
+1,2025-11-27 07:42:57.925253500+00:00,services.exe,services.exe
+1,2025-11-27 07:42:57.924880900+00:00,winlogon.exe,winlogon.exe
+1,2025-11-27 07:42:57.921468200+00:00,csrss.exe,"%%systemroot%%\system32\csrss.exe objectdirectory=\windows sharedsection=1024,20480,768 windows=on subsystemtype=windows serverdll=basesrv,1 serverdll=winsrv:userserverdllinitialization,3 serverdll=sxssrv,4 profilecontrol=off maxrequestthreads=16"
+1,2025-11-27 07:42:57.920441400+00:00,wininit.exe,wininit.exe
+1,2025-11-27 07:42:57.919903+00:00,smss.exe,\systemroot\system32\smss.exe 0000010c 00000084
+1,2025-11-27 07:42:57.915864600+00:00,csrss.exe,"%%systemroot%%\system32\csrss.exe objectdirectory=\windows sharedsection=1024,20480,768 windows=on subsystemtype=windows serverdll=basesrv,1 serverdll=winsrv:userserverdllinitialization,3 serverdll=sxssrv,4 profilecontrol=off maxrequestthreads=16"
+1,2025-11-27 07:42:57.911656900+00:00,smss.exe,\systemroot\system32\smss.exe 00000080 00000084
+13,2025-11-27 07:42:57.870895+00:00,system,
+13,2025-11-27 07:42:57.870702500+00:00,system,
+13,2025-11-27 07:42:57.870240100+00:00,system,
+13,2025-11-27 07:40:11.746793300+00:00,tiworker.exe,
+13,2025-11-27 07:40:11.746289600+00:00,tiworker.exe,
+13,2025-11-27 07:40:11.603635400+00:00,tiworker.exe,
+13,2025-11-27 07:40:11.603149600+00:00,tiworker.exe,
+1,2025-11-27 07:39:46.020047400+00:00,vssvc.exe,vssvc.exe
+1,2025-11-27 07:39:33.695335900+00:00,tiworker.exe,tiworker.exe -embedding
+13,2025-11-27 07:39:33.643720300+00:00,trustedinstaller.exe,
+1,2025-11-27 07:39:33.591203700+00:00,trustedinstaller.exe,trustedinstaller.exe
+5,2025-11-27 07:39:31.694193700+00:00,onedrive.exe,
+1,2025-11-27 07:39:30.559084400+00:00,logonui.exe,"""logonui.exe"" /flags:0x4 /state0:0xa33e5055 /state1:0x41c64e6d"
+22,2025-11-27 07:39:20.332922500+00:00,msedge.exe,
+22,2025-11-27 07:39:12.137693100+00:00,msedge.exe,
+22,2025-11-27 07:39:12.136965600+00:00,msedge.exe,
+1,2025-11-27 07:39:11.188749600+00:00,identity_helper.exe,"""c:\program files (x86)\microsoft\edge\application\142.0.3595.94\identity_helper.exe"" --type=utility --utility-sub-type=winrt_app_id.mojom.winrtappidservice --lang=en-us --service-sandbox-type=none --ram-no-pressure-read-main-dll --metrics-shmem-handle=4564,i,7913136033116798109,13356180924583675381,524288 --field-trial-handle=2116,i,11040118502373511391,10834904056974950447,262144 --variations-seed-version --trace-process-track-uuid=3190708990997080739 --mojo-platform-channel-handle=4580 /prefetch:8"
+1,2025-11-27 07:39:11.145259300+00:00,identity_helper.exe,"""c:\program files (x86)\microsoft\edge\application\142.0.3595.94\identity_helper.exe"" --type=utility --utility-sub-type=winrt_app_id.mojom.winrtappidservice --lang=en-us --service-sandbox-type=none --ram-no-pressure-read-main-dll --metrics-shmem-handle=4564,i,7913136033116798109,13356180924583675381,524288 --field-trial-handle=2116,i,11040118502373511391,10834904056974950447,262144 --variations-seed-version --trace-process-track-uuid=3190708990997080739 --mojo-platform-channel-handle=4580 /prefetch:8"
+22,2025-11-27 07:39:11.051850800+00:00,msedge.exe,
+1,2025-11-27 07:39:09.479858500+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=utility --utility-sub-type=storage.mojom.storageservice --lang=en-us --service-sandbox-type=service --startup-read-main-dll --metrics-shmem-handle=2496,i,9048324411015124174,17180984305984624586,524288 --field-trial-handle=2116,i,11040118502373511391,10834904056974950447,262144 --variations-seed-version --trace-process-track-uuid=3190708990060038890 --mojo-platform-channel-handle=2508 /prefetch:8"
+1,2025-11-27 07:39:09.470959600+00:00,elevation_service.exe,"""c:\program files (x86)\microsoft\edge\application\142.0.3595.94\elevation_service.exe"""
+1,2025-11-27 07:39:09.296634200+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=utility --utility-sub-type=network.mojom.networkservice --lang=en-us --service-sandbox-type=none --startup-read-main-dll --metrics-shmem-handle=2040,i,4256063994573981333,8734923770195171827,524288 --field-trial-handle=2116,i,11040118502373511391,10834904056974950447,262144 --variations-seed-version --trace-process-track-uuid=3190708989122997041 --mojo-platform-channel-handle=2020 /prefetch:3"
+1,2025-11-27 07:39:09.290486200+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=gpu-process --no-pre-read-main-dll --gpu-preferences=saaaaaaaaadgaaaeaaaaaaaaaaaaagaaaqaaaaaaaaaaaaaaaaaaaaiaaaaaaaaaaaaaaaaaaaaqaaaaaaaaabaaaaaaaaaacaaaaaaaaaaiaaaaaaaaaa== --startup-read-main-dll --metrics-shmem-handle=1836,i,7800549908721439683,6989080264238458228,262144 --field-trial-handle=2116,i,11040118502373511391,10834904056974950447,262144 --variations-seed-version --trace-process-track-uuid=3190708988185955192 --mojo-platform-channel-handle=2112 /prefetch:2"
+1,2025-11-27 07:39:08.911615200+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=crashpad-handler ""--user-data-dir=c:\users\<user>\appdata\local\microsoft\edge\user data"" /prefetch:4 --monitor-self-annotation=ptype=crashpad-handler ""--database=c:\users\<user>\appdata\local\microsoft\edge\user data\crashpad"" --annotation=isofficialbuild=1 --annotation=channel= --annotation=chromium-version=142.0.7444.176 ""--annotation=exe=c:\program files (x86)\microsoft\edge\application\msedge.exe"" --annotation=plat=win64 --annotation=prod=edge --annotation=ver=142.0.3595.94 --initial-client-data=0x24c,0x250,0x254,0x248,0x25c,0x7ffdeb24db58,0x7ffdeb24db64,0x7ffdeb24db70"
+1,2025-11-27 07:39:08.866508700+00:00,svchost.exe,svchost.exe -k wsappx -p
+1,2025-11-27 07:39:08.795985500+00:00,smartscreen.exe,smartscreen.exe -embedding
+1,2025-11-27 07:39:06.768589600+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --no-startup-window"
+3,2025-11-27 07:37:17.758881600+00:00,powershell.exe,
+3,2025-11-27 07:37:17.491098100+00:00,powershell.exe,
+1,2025-11-27 07:37:15.861897300+00:00,calc.exe,"""calc.exe"""
+3,2025-11-27 07:36:23.746252400+00:00,powershell.exe,
+3,2025-11-27 07:36:23.498495700+00:00,powershell.exe,
+1,2025-11-27 07:36:22.065231800+00:00,calc.exe,"""calc.exe"""
+1,2025-11-27 07:36:18.117420100+00:00,notepad.exe,"""notepad.exe"""
+1,2025-11-27 07:36:14.523919200+00:00,notepad.exe,"""notepad.exe"""
+3,2025-11-27 07:35:39.369302200+00:00,powershell.exe,
+3,2025-11-27 07:35:39.369287700+00:00,powershell.exe,
+1,2025-11-27 07:35:36.564247700+00:00,notepad.exe,"""notepad.exe"""
+3,2025-11-27 07:34:52.891186600+00:00,powershell.exe,
+3,2025-11-27 07:34:52.886586800+00:00,powershell.exe,
+1,2025-11-27 07:34:51.385806800+00:00,notepad.exe,"""notepad.exe"""
+1,2025-11-27 07:34:48.891691600+00:00,notepad.exe,"""notepad.exe"""
+1,2025-11-27 07:34:45.831201+00:00,calc.exe,"""calc.exe"""
+3,2025-11-27 07:34:06.999229400+00:00,powershell.exe,
+3,2025-11-27 07:34:06.999217500+00:00,powershell.exe,
+1,2025-11-27 07:34:04.470428+00:00,calc.exe,"""calc.exe"""
+3,2025-11-27 07:33:23.668408100+00:00,powershell.exe,
+3,2025-11-27 07:33:23.468275600+00:00,powershell.exe,
+1,2025-11-27 07:33:22.346466600+00:00,calc.exe,"""calc.exe"""
+1,2025-11-27 07:33:19.927920800+00:00,calc.exe,"""calc.exe"""
+1,2025-11-27 07:33:17.180673500+00:00,notepad.exe,"""notepad.exe"""
+1,2025-11-27 07:33:14.355473100+00:00,notepad.exe,"""notepad.exe"""
+3,2025-11-27 07:32:39.243435+00:00,powershell.exe,
+3,2025-11-27 07:32:39.241606+00:00,powershell.exe,
+1,2025-11-27 07:32:36.332430+00:00,notepad.exe,"""notepad.exe"""
+1,2025-11-27 07:32:31.337539300+00:00,notepad.exe,"""notepad.exe"""
+1,2025-11-27 07:32:26.589590800+00:00,calc.exe,"""calc.exe"""
+1,2025-11-27 07:32:21.396224900+00:00,notepad.exe,"""notepad.exe"""
+1,2025-11-27 07:32:16.484988200+00:00,calc.exe,"""calc.exe"""
+1,2025-11-27 07:32:11.284045+00:00,notepad.exe,"""notepad.exe"""
+1,2025-11-27 07:32:05.800172700+00:00,calc.exe,"""calc.exe"""
+1,2025-11-27 07:32:00.101415800+00:00,notepad.exe,"""notepad.exe"""
+1,2025-11-27 07:31:53.830165900+00:00,notepad.exe,"""notepad.exe"""
+3,2025-11-27 07:31:22.044573800+00:00,powershell.exe,
+3,2025-11-27 07:31:22.044557300+00:00,powershell.exe,
+1,2025-11-27 07:31:18.702450200+00:00,notepad.exe,"""notepad.exe"""
+1,2025-11-27 07:31:14.068059100+00:00,calc.exe,"""calc.exe"""
+3,2025-11-27 07:30:29.050749700+00:00,powershell.exe,
+3,2025-11-27 07:30:29.045174700+00:00,powershell.exe,
+1,2025-11-27 07:30:27.657339300+00:00,calc.exe,"""calc.exe"""
+3,2025-11-27 07:30:27.266853700+00:00,powershell.exe,
+1,2025-11-27 07:30:23.513088400+00:00,calc.exe,"""calc.exe"""
+1,2025-11-27 07:30:19.640933500+00:00,taskhostw.exe,taskhostw.exe
+1,2025-11-27 07:28:00.217312700+00:00,microsoftedgeupdate.exe,"""c:\program files (x86)\microsoft\edgeupdate\microsoftedgeupdate.exe"" /ua /installsource scheduler"
+3,2025-11-27 07:27:38.717101800+00:00,powershell.exe,
+3,2025-11-27 07:27:38.714869300+00:00,powershell.exe,
+1,2025-11-27 07:27:37.633533900+00:00,svchost.exe,svchost.exe -k wusvcs -p
+11,2025-11-27 07:27:36.642256600+00:00,svchost.exe,
+11,2025-11-27 07:27:36.633634+00:00,svchost.exe,
+11,2025-11-27 07:27:36.629497500+00:00,svchost.exe,
+11,2025-11-27 07:27:36.619699100+00:00,svchost.exe,
+11,2025-11-27 07:27:36.546725800+00:00,svchost.exe,
+11,2025-11-27 07:27:36.540934400+00:00,svchost.exe,
+11,2025-11-27 07:27:36.532800500+00:00,svchost.exe,
+11,2025-11-27 07:27:36.515447700+00:00,svchost.exe,
+11,2025-11-27 07:27:36.484420700+00:00,svchost.exe,
+1,2025-11-27 07:27:36.230169300+00:00,calc.exe,"""calc.exe"""
+1,2025-11-27 07:21:59.305398400+00:00,svchost.exe,svchost.exe -k wusvcs -p
+11,2025-11-27 07:21:58.053856+00:00,svchost.exe,
+11,2025-11-27 07:21:58.045883900+00:00,svchost.exe,
+11,2025-11-27 07:21:58.039583200+00:00,svchost.exe,
+11,2025-11-27 07:21:58.028255200+00:00,svchost.exe,
+11,2025-11-27 07:21:57.985573300+00:00,svchost.exe,
+11,2025-11-27 07:21:57.981184200+00:00,svchost.exe,
+11,2025-11-27 07:21:57.972021700+00:00,svchost.exe,
+11,2025-11-27 07:21:57.960247300+00:00,svchost.exe,
+11,2025-11-27 07:21:57.924927700+00:00,svchost.exe,
+1,2025-11-27 07:21:55.333248900+00:00,tiworker.exe,tiworker.exe -embedding
+13,2025-11-27 07:21:55.297879+00:00,trustedinstaller.exe,
+1,2025-11-27 07:21:55.188461100+00:00,trustedinstaller.exe,trustedinstaller.exe
+1,2025-11-27 07:21:54.927029400+00:00,taskhostw.exe,taskhostw.exe install $(arg0)
+1,2025-11-27 07:18:31.581107100+00:00,notepad.exe,"""notepad.exe"""
+1,2025-11-27 07:18:28.281274500+00:00,calc.exe,"""calc.exe"""
+3,2025-11-27 07:17:41.685254400+00:00,powershell.exe,
+3,2025-11-27 07:17:41.366285500+00:00,powershell.exe,
+1,2025-11-27 07:17:39.371711700+00:00,calc.exe,"""calc.exe"""
+1,2025-11-27 07:17:33.889969700+00:00,calc.exe,"""calc.exe"""
+1,2025-11-27 07:17:27.834964600+00:00,calc.exe,"""calc.exe"""
+1,2025-11-27 07:17:16.288049900+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=utility --utility-sub-type=pooledprocess2 --lang=en-us --service-sandbox-type=utility --skip-read-main-dll --metrics-shmem-handle=10616,i,3408588009560368203,3534142031073044297,524288 --field-trial-handle=2000,i,5807201515213463201,10574435994239111543,262144 --variations-seed-version --trace-process-track-uuid=3190709123119981448 --mojo-platform-channel-handle=10576 /prefetch:8"
+3,2025-11-27 07:16:40.096026400+00:00,powershell.exe,
+3,2025-11-27 07:16:39.377098500+00:00,powershell.exe,
+1,2025-11-27 07:16:37.872125800+00:00,notepad.exe,"""notepad.exe"""
+1,2025-11-27 07:16:34.310547800+00:00,notepad.exe,"""notepad.exe"""
+1,2025-11-27 07:16:31.179773400+00:00,calc.exe,"""calc.exe"""
+1,2025-11-27 07:16:26.775958800+00:00,svchost.exe,svchost.exe -k wsappx -p
+3,2025-11-27 07:16:15.179105900+00:00,powershell.exe,
+3,2025-11-27 07:16:15.179099300+00:00,powershell.exe,
+1,2025-11-27 07:16:13.060772600+00:00,notepad.exe,"""notepad.exe"""
+1,2025-11-27 07:15:48.284541200+00:00,mspaint.exe,"""mspaint.exe"""
+1,2025-11-27 07:15:39.499521700+00:00,wordpad.exe,"""c:\program files\windows nt\accessories\wordpad.exe"""
+1,2025-11-27 07:15:39.311174200+00:00,write.exe,"""write.exe"""
+1,2025-11-27 07:15:30.547570900+00:00,mspaint.exe,"""mspaint.exe"""
+1,2025-11-27 07:15:22.628543300+00:00,mspaint.exe,"""mspaint.exe"""
+1,2025-11-27 07:15:14.044070300+00:00,notepad.exe,"""notepad.exe"""
+1,2025-11-27 07:15:06.296353800+00:00,mspaint.exe,"""mspaint.exe"""
+3,2025-11-27 07:15:03.058477600+00:00,powershell.exe,
+1,2025-11-27 07:14:58.913289500+00:00,notepad.exe,"""notepad.exe"""
+3,2025-11-27 07:14:22.441655700+00:00,powershell.exe,
+3,2025-11-27 07:14:22.439404300+00:00,powershell.exe,
+1,2025-11-27 07:14:17.387639+00:00,notepad.exe,"""notepad.exe"""
+1,2025-11-27 07:14:09.722830600+00:00,svchost.exe,svchost.exe -k printworkflow
+1,2025-11-27 07:14:08.351146+00:00,wordpad.exe,"""c:\program files\windows nt\accessories\wordpad.exe"""
+1,2025-11-27 07:14:08.107099800+00:00,write.exe,"""write.exe"""
+3,2025-11-27 07:13:22.288228600+00:00,powershell.exe,
+3,2025-11-27 07:13:22.288217300+00:00,powershell.exe,
+1,2025-11-27 07:13:18.974566100+00:00,mspaint.exe,"""mspaint.exe"""
+1,2025-11-27 07:13:11.790310100+00:00,mspaint.exe,"""mspaint.exe"""
+3,2025-11-27 07:13:07.262799900+00:00,powershell.exe,
+1,2025-11-27 07:13:04.098936500+00:00,mspaint.exe,"""mspaint.exe"""
+1,2025-11-27 07:12:55.478428600+00:00,mspaint.exe,"""mspaint.exe"""
+3,2025-11-27 07:12:04.889402500+00:00,powershell.exe,
+3,2025-11-27 07:12:04.887637300+00:00,powershell.exe,
+1,2025-11-27 07:12:00.606164+00:00,notepad.exe,"""notepad.exe"""
+1,2025-11-27 07:11:49.902518500+00:00,mspaint.exe,"""mspaint.exe"""
+3,2025-11-27 07:11:43.785202500+00:00,powershell.exe,
+1,2025-11-27 07:11:38.432157900+00:00,calc.exe,"""calc.exe"""
+11,2025-11-27 07:10:52.981979600+00:00,notepad.exe,
+11,2025-11-27 07:10:52.553695900+00:00,notepad.exe,
+3,2025-11-27 07:10:37.517218400+00:00,powershell.exe,
+3,2025-11-27 07:10:36.976636+00:00,powershell.exe,
+1,2025-11-27 07:10:34.775683+00:00,notepad.exe,"""notepad.exe"""
+3,2025-11-27 07:09:57.353195900+00:00,powershell.exe,
+22,2025-11-27 07:09:56.888666300+00:00,powershell.exe,
+22,2025-11-27 07:09:56.888629500+00:00,powershell.exe,
+3,2025-11-27 07:09:56.303503500+00:00,powershell.exe,
+1,2025-11-27 07:09:52.497521900+00:00,mspaint.exe,"""mspaint.exe"""
+3,2025-11-27 07:09:47.889036800+00:00,powershell.exe,
+1,2025-11-27 07:09:43.064156300+00:00,mspaint.exe,"""mspaint.exe"""
+22,2025-11-27 07:09:37.848127800+00:00,powershell.exe,
+3,2025-11-27 07:09:35.705201900+00:00,powershell.exe,
+1,2025-11-27 07:09:28.034226800+00:00,svchost.exe,svchost.exe -k wusvcs -p
+1,2025-11-27 07:09:27.358207400+00:00,mspaint.exe,"""mspaint.exe"""
+11,2025-11-27 07:09:26.778160200+00:00,svchost.exe,
+11,2025-11-27 07:09:26.767654200+00:00,svchost.exe,
+11,2025-11-27 07:09:26.758530800+00:00,svchost.exe,
+11,2025-11-27 07:09:26.745312200+00:00,svchost.exe,
+11,2025-11-27 07:09:26.697265400+00:00,svchost.exe,
+11,2025-11-27 07:09:26.692995100+00:00,svchost.exe,
+11,2025-11-27 07:09:26.683058800+00:00,svchost.exe,
+11,2025-11-27 07:09:26.660087300+00:00,svchost.exe,
+11,2025-11-27 07:09:26.618270600+00:00,svchost.exe,
+1,2025-11-27 07:09:19.061511+00:00,svchost.exe,svchost.exe -k wsappx -p
+1,2025-11-27 07:06:41.483063800+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=utility --utility-sub-type=edge_xpay_wallet.mojom.edgexpaywalletservice --lang=en-us --service-sandbox-type=utility --ram-no-pressure-read-main-dll --metrics-shmem-handle=8344,i,7565211571090309588,4450772700732970452,524288 --field-trial-handle=2000,i,5807201515213463201,10574435994239111543,262144 --variations-seed-version --trace-process-track-uuid=3190709119371814052 --mojo-platform-channel-handle=9784 /prefetch:8"
+11,2025-11-27 07:05:08.721746600+00:00,vboxtray.exe,
+11,2025-11-27 07:05:08.717604200+00:00,vboxtray.exe,
+11,2025-11-27 07:05:08.702173800+00:00,vboxtray.exe,
+11,2025-11-27 07:05:08.604736400+00:00,vboxtray.exe,
+1,2025-11-27 07:03:58.437155800+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=utility --utility-sub-type=pooledprocess2 --lang=en-us --service-sandbox-type=utility --skip-read-main-dll --metrics-shmem-handle=8268,i,6425436150486849820,11542557363024164458,524288 --field-trial-handle=2000,i,5807201515213463201,10574435994239111543,262144 --variations-seed-version --trace-process-track-uuid=3190709112812521109 --mojo-platform-channel-handle=6968 /prefetch:8"
+13,2025-11-27 07:02:08.666199900+00:00,explorer.exe,
+13,2025-11-27 07:02:08.658039100+00:00,explorer.exe,
+13,2025-11-27 07:02:08.651015400+00:00,explorer.exe,
+13,2025-11-27 07:02:08.585839600+00:00,explorer.exe,
+13,2025-11-27 07:02:08.562616600+00:00,explorer.exe,
+1,2025-11-27 06:57:57.844025900+00:00,svchost.exe,svchost.exe -k wsappx -p
+1,2025-11-27 06:51:47.970705200+00:00,svchost.exe,svchost.exe -k wusvcs -p
+11,2025-11-27 06:51:47.582539600+00:00,svchost.exe,
+11,2025-11-27 06:51:47.577366+00:00,svchost.exe,
+11,2025-11-27 06:51:47.572768100+00:00,svchost.exe,
+11,2025-11-27 06:51:47.566413200+00:00,svchost.exe,
+11,2025-11-27 06:51:47.541909900+00:00,svchost.exe,
+11,2025-11-27 06:51:47.536729300+00:00,svchost.exe,
+11,2025-11-27 06:51:47.529892200+00:00,svchost.exe,
+11,2025-11-27 06:51:47.523313600+00:00,svchost.exe,
+11,2025-11-27 06:51:47.503698800+00:00,svchost.exe,
+11,2025-11-27 06:43:48.952612900+00:00,svchost.exe,
+11,2025-11-27 06:43:48.945703100+00:00,svchost.exe,
+11,2025-11-27 06:43:48.940187800+00:00,svchost.exe,
+11,2025-11-27 06:43:48.929540800+00:00,svchost.exe,
+11,2025-11-27 06:43:48.895416500+00:00,svchost.exe,
+11,2025-11-27 06:43:48.887187200+00:00,svchost.exe,
+11,2025-11-27 06:43:48.880186900+00:00,svchost.exe,
+11,2025-11-27 06:43:48.871319100+00:00,svchost.exe,
+11,2025-11-27 06:43:48.845082700+00:00,svchost.exe,
+11,2025-11-27 06:43:33.971003600+00:00,svchost.exe,
+11,2025-11-27 06:43:33.963869200+00:00,svchost.exe,
+11,2025-11-27 06:43:33.959104400+00:00,svchost.exe,
+11,2025-11-27 06:43:33.949714900+00:00,svchost.exe,
+11,2025-11-27 06:43:33.920055200+00:00,svchost.exe,
+11,2025-11-27 06:43:33.915630600+00:00,svchost.exe,
+11,2025-11-27 06:43:33.909475700+00:00,svchost.exe,
+11,2025-11-27 06:43:33.901762900+00:00,svchost.exe,
+11,2025-11-27 06:43:33.879375500+00:00,svchost.exe,
+1,2025-11-27 06:43:28.085340200+00:00,svchost.exe,svchost.exe -k wusvcs -p
+11,2025-11-27 06:43:26.331569300+00:00,svchost.exe,
+11,2025-11-27 06:43:26.321250500+00:00,svchost.exe,
+11,2025-11-27 06:43:26.315117900+00:00,svchost.exe,
+11,2025-11-27 06:43:26.303088500+00:00,svchost.exe,
+11,2025-11-27 06:43:26.254215100+00:00,svchost.exe,
+11,2025-11-27 06:43:26.246511900+00:00,svchost.exe,
+11,2025-11-27 06:43:26.239478200+00:00,svchost.exe,
+11,2025-11-27 06:43:26.228011500+00:00,svchost.exe,
+11,2025-11-27 06:43:26.193648+00:00,svchost.exe,
+1,2025-11-27 06:43:25.624847+00:00,tiworker.exe,tiworker.exe -embedding
+13,2025-11-27 06:43:25.594578100+00:00,trustedinstaller.exe,
+1,2025-11-27 06:43:25.442782600+00:00,trustedinstaller.exe,trustedinstaller.exe
+1,2025-11-27 06:43:25.151973600+00:00,usoclient.exe,"""usoclient.exe"" startscan"
+1,2025-11-27 06:43:25.069822900+00:00,taskhostw.exe,taskhostw.exe
+1,2025-11-27 06:37:22.444530900+00:00,sc.exe,"""sc.exe"" start wuauserv"
+1,2025-11-27 06:30:01.269948200+00:00,wsqmcons.exe,"""wsqmcons.exe"""
+1,2025-11-27 06:24:27.428757900+00:00,svchost.exe,svchost.exe -k wusvcs -p
+11,2025-11-27 06:24:25.719146700+00:00,svchost.exe,
+11,2025-11-27 06:24:25.713277900+00:00,svchost.exe,
+11,2025-11-27 06:24:25.707417500+00:00,svchost.exe,
+11,2025-11-27 06:24:25.697569600+00:00,svchost.exe,
+11,2025-11-27 06:24:25.661816400+00:00,svchost.exe,
+11,2025-11-27 06:24:25.658021100+00:00,svchost.exe,
+11,2025-11-27 06:24:25.652602300+00:00,svchost.exe,
+11,2025-11-27 06:24:25.644935400+00:00,svchost.exe,
+11,2025-11-27 06:24:25.621359200+00:00,svchost.exe,
+1,2025-11-27 06:24:22.749500300+00:00,tiworker.exe,tiworker.exe -embedding
+13,2025-11-27 06:24:22.706946200+00:00,trustedinstaller.exe,
+1,2025-11-27 06:24:22.593607600+00:00,trustedinstaller.exe,trustedinstaller.exe
+1,2025-11-27 06:24:22.315520900+00:00,rundll32.exe,"""rundll32.exe"" c:\windows\system32\appxdeploymentclient.dll,appxprestagecleanupruntask"
+1,2025-11-27 06:24:22.307414400+00:00,taskhostw.exe,taskhostw.exe install $(arg0)
+1,2025-11-27 06:24:22.303578600+00:00,svchost.exe,svchost.exe -k wsappx -p
+1,2025-11-27 06:18:56.159971500+00:00,mspaint.exe,"""mspaint.exe"""
+1,2025-11-27 06:18:55.643245500+00:00,calc.exe,"""calc.exe"""
+1,2025-11-27 06:18:55.125134300+00:00,notepad.exe,"""notepad.exe"""
+22,2025-11-27 06:17:32.630577400+00:00,ping.exe,
+1,2025-11-27 06:17:30.369037200+00:00,ping.exe,"""ping.exe"" github.com"
+22,2025-11-27 06:17:08.831292200+00:00,ping.exe,
+1,2025-11-27 06:17:06.073433700+00:00,ping.exe,"""ping.exe"" microsoft.com"
+22,2025-11-27 06:17:04.328900900+00:00,ping.exe,
+1,2025-11-27 06:17:01.204022900+00:00,ping.exe,"""ping.exe"" bing.com"
+1,2025-11-27 06:16:46.039356200+00:00,microsoftedgeupdate.exe,"""c:\program files (x86)\microsoft\edgeupdate\microsoftedgeupdate.exe"" /ua /installsource scheduler"
+13,2025-11-27 06:16:26.723236300+00:00,system,
+13,2025-11-27 06:16:26.706586200+00:00,system,
+1,2025-11-27 06:16:25.245627500+00:00,mspaint.exe,"""mspaint.exe"""
+1,2025-11-27 06:16:23.681681900+00:00,calc.exe,"""calc.exe"""
+1,2025-11-27 06:16:22.053771600+00:00,notepad.exe,"""notepad.exe"""
+1,2025-11-27 06:13:39.130311400+00:00,svchost.exe,svchost.exe -k wsappx -p
+22,2025-11-27 06:13:18.193036700+00:00,msedge.exe,
+1,2025-11-27 06:12:59.072842300+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=utility --utility-sub-type=audio.mojom.audioservice --lang=en-us --service-sandbox-type=audio --skip-read-main-dll --metrics-shmem-handle=8308,i,17322878369545159377,8275436464615813146,524288 --field-trial-handle=2000,i,5807201515213463201,10574435994239111543,262144 --variations-seed-version --trace-process-track-uuid=3190709100630977072 --mojo-platform-channel-handle=10784 /prefetch:8"
+22,2025-11-27 06:12:52.421547700+00:00,msedge.exe,
+22,2025-11-27 06:12:43.511758600+00:00,msedge.exe,
+22,2025-11-27 06:12:43.511665900+00:00,msedge.exe,
+1,2025-11-27 06:11:11.290476700+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=utility --utility-sub-type=unzip.mojom.unzipper --lang=en-us --service-sandbox-type=service --skip-read-main-dll --metrics-shmem-handle=8716,i,8194248179023531940,3888703948844139628,524288 --field-trial-handle=2000,i,5807201515213463201,10574435994239111543,262144 --variations-seed-version --trace-process-track-uuid=3190709077204930847 --mojo-platform-channel-handle=9132 /prefetch:8"
+1,2025-11-27 06:11:11.201445300+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=utility --utility-sub-type=unzip.mojom.unzipper --lang=en-us --service-sandbox-type=service --skip-read-main-dll --metrics-shmem-handle=8240,i,12050381129291584408,325799598130463048,524288 --field-trial-handle=2000,i,5807201515213463201,10574435994239111543,262144 --variations-seed-version --trace-process-track-uuid=3190709076267888998 --mojo-platform-channel-handle=9048 /prefetch:8"
+1,2025-11-27 06:11:03.894641800+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=utility --utility-sub-type=unzip.mojom.unzipper --lang=en-us --service-sandbox-type=service --skip-read-main-dll --metrics-shmem-handle=9092,i,6123962719449503576,6972360968766227439,524288 --field-trial-handle=2000,i,5807201515213463201,10574435994239111543,262144 --variations-seed-version --trace-process-track-uuid=3190709075330847149 --mojo-platform-channel-handle=9104 /prefetch:8"
+1,2025-11-27 06:11:03.770870800+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=utility --utility-sub-type=unzip.mojom.unzipper --lang=en-us --service-sandbox-type=service --skip-read-main-dll --metrics-shmem-handle=9016,i,7606759477225813408,18376238014746108817,524288 --field-trial-handle=2000,i,5807201515213463201,10574435994239111543,262144 --variations-seed-version --trace-process-track-uuid=3190709074393805300 --mojo-platform-channel-handle=8856 /prefetch:8"
+1,2025-11-27 06:11:02.376677400+00:00,smartscreen.exe,smartscreen.exe -embedding
+1,2025-11-27 06:10:08.556489800+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=utility --utility-sub-type=edge_collections.mojom.collectionsdatamanager --lang=en-us --service-sandbox-type=collections --ram-no-pressure-read-main-dll --metrics-shmem-handle=8232,i,6102554005403922615,15515308081428626461,524288 --field-trial-handle=2000,i,5807201515213463201,10574435994239111543,262144 --variations-seed-version --trace-process-track-uuid=3190709070645637904 --mojo-platform-channel-handle=6604 /prefetch:8"
+22,2025-11-27 06:03:46.837005300+00:00,msedge.exe,
+1,2025-11-27 06:03:43.220915600+00:00,identity_helper.exe,"""c:\program files (x86)\microsoft\edge\application\142.0.3595.94\identity_helper.exe"" --type=utility --utility-sub-type=winrt_app_id.mojom.winrtappidservice --lang=en-us --service-sandbox-type=none --skip-read-main-dll --metrics-shmem-handle=8264,i,2521455538224970506,4847630208151873871,524288 --field-trial-handle=2000,i,5807201515213463201,10574435994239111543,262144 --variations-seed-version --trace-process-track-uuid=3190709063149303112 --mojo-platform-channel-handle=6952 /prefetch:8"
+1,2025-11-27 06:03:43.152484600+00:00,identity_helper.exe,"""c:\program files (x86)\microsoft\edge\application\142.0.3595.94\identity_helper.exe"" --type=utility --utility-sub-type=winrt_app_id.mojom.winrtappidservice --lang=en-us --service-sandbox-type=none --skip-read-main-dll --metrics-shmem-handle=8264,i,2521455538224970506,4847630208151873871,524288 --field-trial-handle=2000,i,5807201515213463201,10574435994239111543,262144 --variations-seed-version --trace-process-track-uuid=3190709063149303112 --mojo-platform-channel-handle=6952 /prefetch:8"
+1,2025-11-27 06:03:32.596042200+00:00,msedge.exe,"""c:\program files (x86)\microsoft\edge\application\msedge.exe"" --type=utility --utility-sub-type=pooledprocess2 --lang=en-us --service-sandbox-type=utility --skip-read-main-dll --metrics-shmem-handle=7824,i,14528142433565238601,10506492539173074695,524288 --field-trial-handle=2000,i,5807201515213463201,10574435994239111543,262144 --variations-seed-version --trace-process-track-uuid=3190709059401135716 --mojo-platform-channel-handle=4316 /prefetch:8"
+1,2025-11-27 06:00:40.834451600+00:00,svchost.exe,svchost.exe -k wusvcs -p
+11,2025-11-27 06:00:39.679024100+00:00,svchost.exe,
+11,2025-11-27 06:00:39.672663300+00:00,svchost.exe,
+11,2025-11-27 06:00:39.668314300+00:00,svchost.exe,
+11,2025-11-27 06:00:39.660265800+00:00,svchost.exe,
+11,2025-11-27 06:00:39.625655700+00:00,svchost.exe,
+11,2025-11-27 06:00:39.622619600+00:00,svchost.exe,
+11,2025-11-27 06:00:39.616904100+00:00,svchost.exe,
+11,2025-11-27 06:00:39.608011800+00:00,svchost.exe,
+11,2025-11-27 06:00:39.579423800+00:00,svchost.exe,
+1,2025-11-27 05:53:35.078768700+00:00,rundll32.exe,"""rundll32.exe"" /d acproxy.dll,performautochkoperations"
+1,2025-11-27 05:53:34.980862300+00:00,taskhostw.exe,taskhostw.exe
+11,2025-11-27 05:49:04.499424200+00:00,mscorsvw.exe,
+11,2025-11-27 05:49:03.183547+00:00,mscorsvw.exe,
+11,2025-11-27 05:48:57.934632900+00:00,mscorsvw.exe,
+11,2025-11-27 05:48:55.745931500+00:00,mscorsvw.exe,
+11,2025-11-27 05:48:55.051853800+00:00,mscorsvw.exe,
+11,2025-11-27 05:48:53.002015400+00:00,mscorsvw.exe,
+11,2025-11-27 05:48:51.655048300+00:00,mscorsvw.exe,
+11,2025-11-27 05:48:50.223540400+00:00,mscorsvw.exe,
+11,2025-11-27 05:48:48.693529600+00:00,mscorsvw.exe,
+11,2025-11-27 05:48:36.418716900+00:00,mscorsvw.exe,
+11,2025-11-27 05:48:30.166779800+00:00,mscorsvw.exe,
+11,2025-11-27 05:48:27.650201700+00:00,mscorsvw.exe,
+11,2025-11-27 05:48:23.440164900+00:00,mscorsvw.exe,
+11,2025-11-27 05:48:15.495525100+00:00,mscorsvw.exe,
+11,2025-11-27 05:48:11.385986500+00:00,mscorsvw.exe,
+11,2025-11-27 05:48:08.248229800+00:00,mscorsvw.exe,
+11,2025-11-27 05:48:07.361243200+00:00,mscorsvw.exe,
+11,2025-11-27 05:48:02.418152100+00:00,mscorsvw.exe,
+11,2025-11-27 05:48:00.625416300+00:00,mscorsvw.exe,
+11,2025-11-27 05:47:52.506331+00:00,mscorsvw.exe,
+11,2025-11-27 05:47:50.316757300+00:00,mscorsvw.exe,
+11,2025-11-27 05:47:48.923103200+00:00,mscorsvw.exe,
+11,2025-11-27 05:47:46.890988+00:00,mscorsvw.exe,
+1,2025-11-27 05:47:22.065683+00:00,defrag.exe,"""defrag.exe"" -p 430 -s 0000000000000850 -b -onlypreferred c:"
+1,2025-11-27 05:47:16.191155300+00:00,svchost.exe,svchost.exe -k wusvcs -p
+11,2025-11-27 05:47:15.746986800+00:00,mscorsvw.exe,
+1,2025-11-27 05:47:11.662065500+00:00,tiworker.exe,tiworker.exe -embedding
+13,2025-11-27 05:47:11.601041100+00:00,trustedinstaller.exe,
+1,2025-11-27 05:47:11.345033200+00:00,trustedinstaller.exe,trustedinstaller.exe
+11,2025-11-27 05:47:11.323513400+00:00,svchost.exe,
+11,2025-11-27 05:47:11.310607+00:00,svchost.exe,
+11,2025-11-27 05:47:11.295410300+00:00,svchost.exe,
+11,2025-11-27 05:47:11.272224400+00:00,svchost.exe,
+11,2025-11-27 05:47:11.184111700+00:00,svchost.exe,
+11,2025-11-27 05:47:11.183806300+00:00,svchost.exe,
+11,2025-11-27 05:47:11.166997600+00:00,svchost.exe,
+11,2025-11-27 05:47:11.136092800+00:00,svchost.exe,
+1,2025-11-27 05:47:11.134646400+00:00,ngentask.exe,"""ngentask.exe"" /runtimewide /critical /stopevent:504"
+1,2025-11-27 05:47:11.111517700+00:00,ngentask.exe,"""ngentask.exe"" /runtimewide /critical /stopevent:956"
+11,2025-11-27 05:47:11.089812700+00:00,svchost.exe,
+1,2025-11-27 05:47:10.952783600+00:00,taskhostw.exe,taskhostw.exe install $(arg0)
+1,2025-11-27 05:47:10.753334400+00:00,taskhostw.exe,taskhostw.exe <guid>
+1,2025-11-27 05:47:10.684359800+00:00,devicecensus.exe,"""devicecensus.exe"" usercxt"
+1,2025-11-27 05:41:39.579158800+00:00,svchost.exe,svchost.exe -k wusvcs -p
+11,2025-11-27 05:41:38.256489+00:00,svchost.exe,
+11,2025-11-27 05:41:38.248423100+00:00,svchost.exe,
+11,2025-11-27 05:41:38.243573600+00:00,svchost.exe,
+11,2025-11-27 05:41:38.234500100+00:00,svchost.exe,
+11,2025-11-27 05:41:38.199306400+00:00,svchost.exe,
+11,2025-11-27 05:41:38.196011100+00:00,svchost.exe,
+11,2025-11-27 05:41:38.190345600+00:00,svchost.exe,
+11,2025-11-27 05:41:38.180630300+00:00,svchost.exe,
+11,2025-11-27 05:41:38.151068+00:00,svchost.exe,
+1,2025-11-27 05:39:47.377947600+00:00,wermgr.exe,"""wermgr.exe"" -upload"
+22,2025-11-27 05:39:29.258972200+00:00,svchost.exe,
+1,2025-11-27 05:37:04.453135200+00:00,notepad.exe,"""notepad.exe"" c:\cti pipeline\sysmon\sysmon_logs.csv"
+13,2025-11-27 05:37:04.258414500+00:00,openwith.exe,
+13,2025-11-27 05:37:04.257606400+00:00,openwith.exe,
+1,2025-11-27 05:36:55.461461900+00:00,openwith.exe,openwith.exe -embedding
+13,2025-11-27 05:36:55.440646800+00:00,explorer.exe,
+22,2025-11-27 05:35:50.185244700+00:00,ping.exe,
+1,2025-11-27 05:35:48.376637700+00:00,ping.exe,"""ping.exe"" google.com"
+22,2025-11-27 05:35:44.565728+00:00,svchost.exe,
+22,2025-11-27 05:35:44.560616+00:00,searchapp.exe,
+11,2025-11-27 05:35:41.719790400+00:00,powershell.exe,
+1,2025-11-27 05:35:40.607768800+00:00,powershell.exe,"""powershell.exe"""
+11,2025-11-27 05:35:05.243211200+00:00,notepad.exe,
+11,2025-11-27 05:35:04.789290300+00:00,notepad.exe,
+22,2025-11-27 05:34:49.154343500+00:00,searchapp.exe,
+1,2025-11-27 05:34:46.532707900+00:00,notepad.exe,"""notepad.exe"""
+1,2025-11-27 05:34:45.823957600+00:00,svchost.exe,svchost.exe -k wsappx -p
+1,2025-11-27 05:30:13.770602700+00:00,mmc.exe,"""mmc.exe"" ""c:\windows\system32\eventvwr.msc"""
+1,2025-11-27 05:30:13.651663+00:00,eventvwr.exe,"""eventvwr.exe"""
+1,2025-11-27 05:30:12.718961900+00:00,consent.exe,consent.exe 1292 318 0000015ce5a863d0
+1,2025-11-27 05:30:12.694890600+00:00,eventvwr.exe,"""eventvwr.exe"""
+1,2025-11-27 05:30:12.525053100+00:00,smartscreen.exe,smartscreen.exe -embedding
+22,2025-11-27 05:29:23.581170700+00:00,svchost.exe,
+13,2025-11-27 05:23:39.260285800+00:00,svchost.exe,
+13,2025-11-27 05:23:39.260167500+00:00,svchost.exe,
+13,2025-11-27 05:23:39.258512900+00:00,svchost.exe,
+13,2025-11-27 05:23:39.258017900+00:00,svchost.exe,
+13,2025-11-27 05:23:39.124270+00:00,svchost.exe,
+5,2025-11-27 05:23:36.553811200+00:00,sysmon.exe,
+1,2025-11-27 05:23:36.147985700+00:00,sysmon.exe,"""c:\cti pipeline\sysmon\sysmon.exe"""
+11,2025-11-27 05:23:35.615865200+00:00,sysmon.exe,
+13,2025-11-27 05:23:34.133502600+00:00,svchost.exe,
+1,2025-11-27 05:23:34.126897500+00:00,sysmon.exe,"""c:\cti pipeline\sysmon\sysmon.exe"""
+13,2025-11-27 05:23:15.862157400+00:00,svchost.exe,
+13,2025-11-27 05:23:15.861928400+00:00,svchost.exe,
+13,2025-11-27 05:23:15.860522+00:00,svchost.exe,
+13,2025-11-27 05:23:15.859567+00:00,svchost.exe,
+13,2025-11-27 05:23:15.660647900+00:00,svchost.exe,
+13,2025-11-27 05:23:12.155072700+00:00,svchost.exe,
+1,2025-11-27 05:23:12.013601400+00:00,sysmon64.exe,"""c:\cti pipeline\sysmon\sysmon64.exe"""
+1,2025-11-27 05:23:10.891900700+00:00,smartscreen.exe,smartscreen.exe -embedding
+1,2025-11-27 05:22:12.846425700+00:00,taskmgr.exe,"""taskmgr.exe"" /2"
+1,2025-11-27 05:22:11.745989400+00:00,consent.exe,consent.exe 1292 316 0000015ce5a84430
+1,2025-11-27 05:22:11.675379300+00:00,taskmgr.exe,"""taskmgr.exe"" /2"
+1,2025-11-27 05:22:11.392738100+00:00,launchtm.exe,launchtm.exe /2
+5,2025-11-27 05:20:34.083406300+00:00,sysmon.exe,
+1,2025-11-27 05:20:33.634090300+00:00,unsecapp.exe,unsecapp.exe -embedding
+1,2025-11-27 05:20:33.632843700+00:00,sysmon.exe,sysmon.exe
