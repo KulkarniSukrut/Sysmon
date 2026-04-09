@@ -48,9 +48,16 @@ Thumbs.db
 logs/
 *.log
 
-# Models and data files (optional - comment out if you want to include them)
-# models/
-# data/
+# Models and data files (exclude large model files)
+models/**/*.safetensors
+models/**/*.pt
+models/**/*.pth
+models/**/checkpoint-*/
+# Keep small config files
+!models/**/config.json
+!models/**/tokenizer.json
+!models/**/vocab.txt
+!models/**/special_tokens_map.json
 
 # Vector database
 vectordb/*.pypypyy
